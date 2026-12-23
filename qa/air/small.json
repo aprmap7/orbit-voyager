@@ -1,0 +1,233 @@
+{
+  "mode": "small",
+  "viewport": {
+    "width": 667,
+    "height": 320
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "start",
+      "phase": "hold",
+      "id": "earth",
+      "h": 19043.262658013988,
+      "speed": 0,
+      "alt": "0.0001699 AU",
+      "density": "25,414 km",
+      "gl": 0,
+      "luminance": [
+        53.82,
+        60.42,
+        76.9
+      ],
+      "resolution": [
+        1001,
+        480
+      ]
+    },
+    {
+      "name": "heat",
+      "phase": "air",
+      "id": "earth",
+      "h": 130.4005354984365,
+      "heat": 0.948897597009258,
+      "stage": "dive",
+      "air": "진입 준비",
+      "bar": 1.140187738040422e-7,
+      "speed": 35.13326117396536,
+      "alt": "고도 131.2 km",
+      "density": "경계 · <0.001 mbar",
+      "gl": 0,
+      "luminance": [
+        207.56,
+        195.56,
+        206.81
+      ],
+      "resolution": [
+        1001,
+        480
+      ]
+    },
+    {
+      "name": "cloud",
+      "phase": "air",
+      "id": "earth",
+      "h": 9.103326521084455,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.3316053931480652,
+      "speed": 9.698226461297647,
+      "alt": "고도 9.5 km",
+      "density": "중밀도 · 0.31 bar",
+      "gl": 0,
+      "luminance": [
+        162.86,
+        184.1,
+        180.41
+      ],
+      "resolution": [
+        1001,
+        480
+      ]
+    },
+    {
+      "name": "low",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6500000049572918,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.1699999999993125,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        162.18,
+        181.96,
+        175.32
+      ],
+      "resolution": [
+        910,
+        437
+      ]
+    },
+    {
+      "name": "journal",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6500000044916305,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.169999999999999,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        71.77,
+        80.48,
+        94.91
+      ],
+      "resolution": [
+        910,
+        437
+      ]
+    },
+    {
+      "name": "cockpit",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6499999916550223,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.169999999999999,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        175.92,
+        192.38,
+        191.1
+      ],
+      "resolution": [
+        1001,
+        480
+      ]
+    },
+    {
+      "name": "back",
+      "phase": "hold",
+      "id": "earth",
+      "h": 19043.262658013893,
+      "speed": 0,
+      "alt": "0.0001699 AU",
+      "density": "25,414 km",
+      "gl": 0,
+      "luminance": [
+        47.17,
+        51.81,
+        63.63
+      ],
+      "resolution": [
+        1001,
+        480
+      ]
+    },
+    {
+      "name": "saturn",
+      "phase": "hold",
+      "id": "saturn",
+      "h": 286021.0260000094,
+      "speed": 0,
+      "alt": "0.00230 AU",
+      "density": "344,253 km",
+      "gl": 0,
+      "luminance": [
+        48.76,
+        43.21,
+        36.19
+      ],
+      "resolution": [
+        1001,
+        480
+      ]
+    },
+    {
+      "name": "alarm",
+      "phase": "air",
+      "id": "saturn",
+      "h": -91.28888670946617,
+      "heat": 0,
+      "stage": "recover",
+      "air": "자동 상승",
+      "bar": 4.960762282953616,
+      "speed": 13.154226234684991,
+      "alt": "고도 -91.4 km",
+      "density": "고밀도 · 4.97 bar",
+      "gl": 0,
+      "luminance": [
+        161.16,
+        138.14,
+        95.86
+      ],
+      "resolution": [
+        1001,
+        480
+      ]
+    }
+  ],
+  "passed": true,
+  "restore": [
+    {
+      "air": false,
+      "fp": true,
+      "chars": 53691
+    },
+    {
+      "air": true,
+      "fp": true,
+      "height": 1.650000000000022,
+      "chars": 51967
+    },
+    {
+      "air": true,
+      "fp": false,
+      "height": 1.650000000000022,
+      "chars": 68175
+    },
+    {
+      "air": false,
+      "fp": false,
+      "chars": 51995
+    }
+  ]
+}

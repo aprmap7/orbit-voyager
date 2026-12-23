@@ -1,0 +1,22 @@
+{
+  "mode": "fallback",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "passed": true,
+  "errors": [],
+  "http": [],
+  "badRequests": [],
+  "warnings": [],
+  "measures": [],
+  "meta": {
+    "maps": {},
+    "logDepth": true,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1060 3GB (0x00001C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "resolution": [
+      1440,
+      900
+    ]
+  }
+}

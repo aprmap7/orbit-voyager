@@ -1,0 +1,233 @@
+{
+  "mode": "wide",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "start",
+      "phase": "hold",
+      "id": "earth",
+      "h": 19043.262658013988,
+      "speed": 0,
+      "alt": "0.0001699 AU",
+      "density": "25,414 km",
+      "gl": 0,
+      "luminance": [
+        51.24,
+        57.7,
+        73.62
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    },
+    {
+      "name": "heat",
+      "phase": "air",
+      "id": "earth",
+      "h": 150.74353040351616,
+      "heat": 0.5901062831137001,
+      "stage": "dive",
+      "air": "진입 준비",
+      "bar": 9.396056901002206e-9,
+      "speed": 33.93196311596723,
+      "alt": "고도 150.9 km",
+      "density": "경계 · <0.001 mbar",
+      "gl": 0,
+      "luminance": [
+        189.8,
+        184.22,
+        200.25
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    },
+    {
+      "name": "cloud",
+      "phase": "air",
+      "id": "earth",
+      "h": 6.529481585558642,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.45475321261404067,
+      "speed": 7.856061150704703,
+      "alt": "고도 6.7 km",
+      "density": "중밀도 · 0.44 bar",
+      "gl": 0,
+      "luminance": [
+        160.67,
+        183.52,
+        185.43
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    },
+    {
+      "name": "low",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6500000024761903,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.1699999999267858,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        161.76,
+        182.81,
+        177.59
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    },
+    {
+      "name": "journal",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6500000012665623,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.1699999999939716,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        125.54,
+        132.78,
+        145.13
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    },
+    {
+      "name": "cockpit",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6499999959096385,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.16999999999848,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        172.67,
+        190.02,
+        190.87
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    },
+    {
+      "name": "back",
+      "phase": "hold",
+      "id": "earth",
+      "h": 19043.26265801722,
+      "speed": 0,
+      "alt": "0.0001699 AU",
+      "density": "25,414 km",
+      "gl": 0,
+      "luminance": [
+        44.88,
+        49.47,
+        61.06
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    },
+    {
+      "name": "saturn",
+      "phase": "hold",
+      "id": "saturn",
+      "h": 286021.02599997434,
+      "speed": 0,
+      "alt": "0.00230 AU",
+      "density": "344,253 km",
+      "gl": 0,
+      "luminance": [
+        46.76,
+        41.41,
+        34.75
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    },
+    {
+      "name": "alarm",
+      "phase": "air",
+      "id": "saturn",
+      "h": -91.25580049484415,
+      "heat": 0,
+      "stage": "recover",
+      "air": "자동 상승",
+      "bar": 4.957883600470589,
+      "speed": 13.402120629269316,
+      "alt": "고도 -91.4 km",
+      "density": "고밀도 · 4.97 bar",
+      "gl": 0,
+      "luminance": [
+        161.33,
+        138.36,
+        96.05
+      ],
+      "resolution": [
+        1266,
+        585
+      ]
+    }
+  ],
+  "passed": true,
+  "restore": [
+    {
+      "air": false,
+      "fp": true,
+      "chars": 49035
+    },
+    {
+      "air": true,
+      "fp": true,
+      "height": 1.650000000000022,
+      "chars": 51891
+    },
+    {
+      "air": true,
+      "fp": false,
+      "height": 1.650000000000022,
+      "chars": 51703
+    },
+    {
+      "air": false,
+      "fp": false,
+      "chars": 46783
+    }
+  ]
+}

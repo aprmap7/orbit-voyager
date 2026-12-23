@@ -1,0 +1,164 @@
+{
+  "mode": "garage",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "car-1",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 37,
+        "umbrellas": 17,
+        "pose": "drive",
+        "player": false
+      },
+      "view": 1,
+      "lens": 68.2,
+      "stageCity": "street",
+      "eye": 1.73,
+      "x": -5.85,
+      "z": -3.72,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.001730003005832259,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        79.71,
+        67.24,
+        83.94
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "car-2",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 36,
+        "umbrellas": 17,
+        "pose": "drive",
+        "player": false
+      },
+      "view": 1,
+      "lens": 68.2,
+      "stageCity": "street",
+      "eye": 1.73,
+      "x": 52.3,
+      "z": -42.8,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.001730003005832259,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        66.35,
+        65.56,
+        81.25
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "passed": true,
+  "glb": 200,
+  "brand": [
+    "ORBIT VOYAGER · 태양계 탐사 시뮬레이터",
+    "ORBIT VOYAGER",
+    300,
+    0
+  ],
+  "cars": [
+    {
+      "start": {
+        "x": -2.5202534831452277,
+        "z": -4.0207063342263565,
+        "d": 3.3432971997640797,
+        "id": 1
+      },
+      "name": "VESPER",
+      "stop": {
+        "id": 1,
+        "x": -17.059090088924115,
+        "z": -4.425216173160842,
+        "s": 7.284874150426417e-18
+      },
+      "reverse": "R",
+      "exit": {
+        "x": -14.19726522643099,
+        "z": -2.3313890136329816,
+        "d": 1.91
+      }
+    },
+    {
+      "start": {
+        "x": 55.87256203881854,
+        "z": -42.370586986697816,
+        "d": 3.5982766788006426,
+        "id": 2
+      },
+      "name": "PULSE R",
+      "stop": {
+        "id": 2,
+        "x": 52.3,
+        "z": -31.56388241999995,
+        "s": 0
+      },
+      "reverse": "R",
+      "exit": {
+        "x": 54.209999999999994,
+        "z": -34.37002580999991,
+        "d": 1.9099999999999966
+      }
+    }
+  ],
+  "gl": 0
+}

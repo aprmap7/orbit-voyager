@@ -1,0 +1,249 @@
+body[data-screen=play] canvas{cursor:grab}
+body[data-screen=play] canvas:active{cursor:grabbing}
+#instruments{--pad:clamp(20px,3vw,55px);--gap:clamp(20px,4.5vh,58px);--zone:#90dfff;position:absolute;inset:0;font-variant-numeric:tabular-nums}
+#instruments button{pointer-events:auto;touch-action:none}
+#instruments .glass{border-radius:13px;background:linear-gradient(130deg,#0c1a2fe6,#050b15ac);border:1px solid #b9d5ff35}
+#instruments button:hover,#orbitBtn[aria-pressed=true]{box-shadow:0 0 18px #72e3ff13; border-color:#97e9ffb0;color:#c5f7ff}
+#infoBtn,#helm,#telemetry,#flightActions{position:absolute}
+#infoBtn{top:var(--gap);left:var(--pad);width:clamp(236px,23vw,365px);display:flex;align-items:stretch;flex-direction:column;text-align:left;gap:7px;padding:15px 19px 16px;letter-spacing:-.015em}
+.planet-heading{display:flex;align-items:center;gap:10px}
+.planet-heading b{font-size:22px}
+.planet-heading span{font:700 11px var(--track);letter-spacing:.12em;color:var(--aqua)}
+.planet-heading i{margin-left:auto;font:bold 13px Georgia,serif;font-style:italic;width:18px;height:18px;line-height:16px;text-align:center;border:1px solid #d5e5ff70;border-radius:100%;color:#c1cfe3}
+#bodyFacts,#bodyNote{font-size:14px;line-height:1.45;word-break:keep-all}
+#bodyNote{color:#bdc9d9}
+#helm{left:50%;top:var(--gap);transform:translateX(-50%);width:clamp(305px,29vw,470px);padding:0 15px 11px}
+#navBtn{width:100%;padding:11px 0 0;gap:11px;text-align:left;line-height:1.3}
+#navBtn svg{width:26px;height:26px;color:var(--zone)}
+#navBtn .chev{width:15px;color:white}
+#navBtn b{font-size:17px}#navBtn strong{font-size:16px;font-weight:680}
+#navBtn small{display:block;margin-top:3px;font-size:13px;color:#c5d3e5}
+#navBtn .range{margin-left:auto;text-align:right}#phase{color:var(--zone)!important}
+#helm .track{margin-top:9px;color:var(--zone);height:2px}
+#leg{transition:transform .1s linear}
+#telemetry{left:var(--pad);bottom:var(--gap);padding:15px 18px 14px;width:clamp(285px,24vw,390px)}
+#telemetry>div{display:flex;align-items:baseline;gap:6px;white-space:nowrap}
+#kmSpeed{font-size:clamp(20px,1.65vw,29px);font-weight:750}
+#multiple{margin-left:auto;color:var(--aqua);font-size:17px}
+#telemetry small{font-size:13px;color:#c5d4e8}
+#powerStrip{margin:10px 0 12px;height:6px;mask:repeating-linear-gradient(90deg,black 0 4px,transparent 4px 7px);transform:skew(-18deg);background:linear-gradient(90deg,#ff9654 0 var(--speed,0%),#aac4dd40 var(--speed,0%))}
+.sunline{font-size:14px}.sunline b{margin-left:auto;color:#ffd2a6}
+#flightActions{display:flex;right:var(--pad);bottom:var(--gap);gap:10px}
+#flightActions button{height:51px;padding:0 18px;font-size:16px;font-weight:680;gap:8px;white-space:nowrap}
+#flightActions svg{width:23px;height:23px}
+#goBtn{background:#ff8e48;color:#180f09;border-radius:13px;box-shadow:0 3px 22px #fa773531}
+#instruments #goBtn:hover{background:#ffae6e;color:#181209}
+#goBtn.cancel{background:#9deeff}
+#goBtn kbd{border-color:#723c2055}
+#flightActions #orbitBtn[aria-pressed=true]{color:#8beaff;border-color:#8beaffb3}
+#beacon{position:absolute;pointer-events:none;transform:translate(-50%,-50%);text-shadow:0 2px 4px black;display:grid;place-items:center;font-size:14px;font-weight:720}
+#beacon i{width:18px;height:18px;transform:rotate(45deg);border:1px solid var(--zone);box-shadow:0 0 8px #0008}
+#beacon span{white-space:nowrap;position:absolute;top:24px}
+.dialog:has(#destinations:not([hidden])){width:min(730px,94vw)}
+#destList{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#destList button{padding:13px 9px;gap:10px;border-radius:10px;background:#adcaff0d;border:1px solid #ccddff20;justify-content:flex-start;text-align:left;min-width:0}
+#destList button:hover,#destList button[aria-current=true]{background:#ff9d4714;border-color:var(--body)}
+#destList button i{width:23px;height:23px;flex:none;border-radius:50%;background:radial-gradient(circle at 26% 22%,#fff7,transparent 34%),radial-gradient(circle at 28% 28%,transparent 32%,#050c20b8 80%),var(--body);position:relative}
+#destList button[data-id=saturn] i:after{content:'';position:absolute;inset:34% -24%;border:2px solid #ffdb97a6;transform:rotate(-19deg);border-radius:100%}
+#destList button[data-id=sun] i{background:radial-gradient(circle at 32% 38%,#fff6ac,#ff932d 68%,#fb7841);box-shadow:0 0 14px #ff8f4170}
+#destList button.moon i{transform:scale(.65)}
+#destList b{font-weight:670;font-size:16px}#destList small{font-size:12px;color:#c5d6ee;display:block;margin-top:4px}
+#destinations .notes,.credits{font-size:14px}.credits a{color:#9fe5ff}
+#bodyInfo .notes{margin-bottom:22px}.row b{font-weight:650}
+body #event{font-size:18px;top:25%;color:#b1f2ff}
+@media(max-width:965px){
+ #instruments{--pad:17px;--gap:20px}
+ #infoBtn{width:215px;padding:12px 13px}#bodyNote{display:none}
+ #helm{width:285px}#flightActions button{padding:0 12px}#flightActions kbd{display:none}
+ #telemetry{width:275px;padding:12px}.sunline{font-size:13px}
+}
+.touch #instruments{--gap:var(--top);--pad:var(--left)}
+.touch #flightActions kbd,.touch #bodyNote,.touch #bodyFacts{display:none}
+.touch #infoBtn{padding:0 12px;width:auto;min-width:142px;height:44px;border-radius:24px}
+.touch .planet-heading{gap:7px}.touch .planet-heading b{font-size:16px}
+.touch .planet-heading span{font-size:9px;letter-spacing:.045em}
+.touch #helm{width:clamp(246px,35vw,340px);padding:0 10px 8px}
+.touch #navBtn{gap:6px;padding-top:7px}.touch #navBtn svg{width:20px;height:20px}.touch #navBtn .chev{width:13px}
+.touch #navBtn b,.touch #navBtn strong{font-size:14px}
+.touch #navBtn small,.touch #telemetry small{font-size:11px}
+.touch #helm .track{margin-top:5px}
+.touch #telemetry{top:calc(var(--gap) + 51px);bottom:auto;width:195px;padding:8px 10px}
+.touch #kmSpeed,.touch #multiple{font-size:14px}
+.touch #powerStrip{height:3px;margin:5px 0 6px}
+.touch .sunline{font-size:12px;flex-wrap:wrap;row-gap:2px!important}
+.touch .sunline small{width:100%;text-align:right}
+.touch #flightActions{bottom:calc(var(--bottom) + 6px);right:auto;left:50%;transform:translateX(-50%);gap:7px}
+.touch #flightActions button{height:44px;font-size:14px;padding:0 13px;gap:5px}
+.touch #flightActions svg{width:20px;height:20px}
+.touch #orbitBtn span{display:none}
+.touch #flightActions #orbitBtn{width:44px;padding:0}
+.touch #destList button{padding:10px 8px;gap:6px}
+.touch #destList b{font-size:14px}
+.touch #destList small{font-size:11px}
+@media(orientation:portrait),(max-width:740px) and (min-height:550px){
+ #instruments{--pad:max(14px,env(safe-area-inset-left));--gap:max(13px,env(safe-area-inset-top))}
+ #hud #infoBtn{width:auto;max-width:calc(100vw - 180px);height:44px;padding:0 10px}
+ #hud .planet-heading{gap:7px}#hud .planet-heading b{font-size:16px}
+ #hud .planet-heading span{font-size:9px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+ #bodyFacts,#bodyNote{display:none}
+ #hud #helm,#hud #telemetry{left:50%;transform:translateX(-50%);width:min(92vw,405px)}
+ #hud #helm{top:calc(var(--gap) + 54px);padding:0 12px 8px}
+ #hud #telemetry{top:calc(var(--gap) + 122px);bottom:auto;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 12px}
+ #hud #telemetry>div{flex-wrap:wrap;gap:2px 4px}
+ #hud #telemetry .sunline{justify-content:flex-end}
+ #hud #multiple,#hud .sunline small{width:100%;margin:0}
+ #hud #powerStrip{display:none}
+ #hud .sunline b{margin:0}
+ #hud #flightActions{bottom:calc(var(--bottom,20px) + 5px);left:50%;right:auto;transform:translateX(-50%);gap:7px}
+ #hud #flightActions button{height:44px;font-size:14px}
+ .touch #touchControls{--pad-bottom:calc(var(--bottom) + 64px)}
+ #destList{grid-template-columns:repeat(2,1fr);gap:6px}
+ #destList button{padding:9px 7px}
+ #destinations .notes{font-size:13px}
+ body #event{top:31%}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .touch #infoBtn{height:40px;min-width:133px}
+ .touch #telemetry{top:calc(var(--gap) + 46px);width:175px}
+ .touch #telemetry>div{gap:3px}
+ .touch #kmSpeed,.touch #multiple{font-size:13px}
+ .touch #flightActions{bottom:var(--bottom)}
+ .touch #flightActions button{padding:0 10px}
+ .touch #destList{gap:5px}
+ .touch #destList button{padding:6px}
+ .touch #destList small{margin-top:1px}
+ .touch #destinations .notes{margin:8px 0 0;font-size:12px}
+}
+@media(orientation:landscape) and (max-width:700px){
+ .touch #helm{width:210px}
+ .touch #navBtn svg,.touch .planet-heading span{display:none}
+ .touch #infoBtn{min-width:100px}
+ .touch #telemetry{width:155px}
+ .touch #telemetry #multiple{font-size:11px}
+ .touch #flightActions button{padding:0 7px;font-size:13px}
+ .touch #destList i{display:none}
+}
+@media(max-width:365px){.touch .planet-heading span{display:none}.touch #infoBtn{min-width:108px}.touch #destList button{gap:3px}}
+#instruments #airBtn{color:#b9f3ff;background:linear-gradient(150deg,#0c2e43eb,#071727e0);border-color:#7bdcf68a}
+#airBtn:disabled{opacity:.75}
+#warningAir{position:absolute;left:50%;top:calc(100% + 9px);transform:translateX(-50%);color:#ffd5b0;font-size:14px;font-weight:710;padding:9px 14px;background:#39160bee;border:1px solid #ff925d;border-radius:10px;white-space:nowrap}
+#instruments.inAir .glass:not(#airBtn){background:linear-gradient(120deg,#061326ed,#020916ba)}
+#instruments.inAir #helm .range small{color:#d4f6ff}
+#instruments.inAir #orbitBtn{display:none}
+#hud:has(#warningAir:not([hidden])) #event{visibility:hidden}
+@media(orientation:portrait),(max-width:740px) and (min-height:550px){
+ #warningAir{top:calc(100% + 80px)}
+ #hud #flightActions{max-width:98vw;gap:5px}
+ #hud #flightActions button{padding:0 10px}
+ #hud #flightActions #orbitBtn{padding:0;flex-shrink:0;width:44px}
+ #hud #flightActions #orbitBtn span,#flightActions kbd{display:none}
+ #hud #flightActions:has(#ringBtn:not([hidden])) button{padding:0 7px}
+ #hud #flightActions:has(#ringBtn:not([hidden])) #airBtn svg{display:none}
+}
+@media(max-width:370px),(orientation:landscape) and (max-width:740px){
+ #hud #flightActions :is(#goBtn,#airBtn) svg{display:none}
+ #hud #flightActions button{font-size:13px;padding:0 8px}
+ #hud #flightActions:has(#ringBtn:not([hidden])) button{padding:0 5px}
+}
+.touch #hud #instruments.inAir #navBtn svg{display:none}
+.touch #instruments.inAir #navBtn .range{white-space:nowrap}
+.touch #hud #instruments.inAir #navBtn b{font-size:13px}
+.touch #instruments.inAir #phase{white-space:nowrap}
+.touch #instruments.inAir #goalKm{font-size:11px}
+/* Mir City keeps the street clear between the horizon and the curb. */
+body.city #instruments :is(#helm,#infoBtn,#telemetry,#airBtn,#goBtn,#ringBtn,#orbitBtn,#beacon),body.city:not(.walking) #cameraBtn,body.city:not(.walking) #touchControls,body.city:not(.walking) #streetHud>:not(#arrivalCity){display:none!important}
+#instruments #flightActions #landBtn{color:#b4fff0;background:linear-gradient(130deg,#0b4648f5,#081925ee);border-color:#56ecdb99}
+#instruments #flightActions #streetPhoto{width:48px;padding:0;color:#e5fbff}
+#streetHud>div{position:absolute;pointer-events:none}
+#borough{left:var(--pad);top:var(--gap);padding:12px 19px 13px}
+#borough b,#arrivalCity b{display:block;font-size:19px;letter-spacing:-.04em;margin-top:5px}
+#borough small,#arrivalCity small{display:block;font:700 10px var(--track);letter-spacing:.17em;color:#70eced}
+#bearing{top:var(--gap);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:13px;padding:10px 14px;font:600 12px var(--track);letter-spacing:.13em}
+#bearing i{width:44px;height:7px;background:repeating-linear-gradient(90deg,#ace5ff9c 0 1px,transparent 1px 7px)}
+#boots{left:var(--pad);bottom:var(--gap);display:flex;align-items:center;gap:13px;padding:15px 17px;font:600 13px var(--track)}
+#walkState{color:#76f8ef;font:700 14px system-ui}
+#walkHint{left:50%;bottom:calc(var(--gap) + 11px);transform:translateX(-50%);font-size:13px;text-shadow:0 2px 4px #000;white-space:nowrap;color:#e5faff;background:#031422aa;padding:7px 14px;border-radius:24px}
+#arrivalCity{left:50%;bottom:12%;transform:translateX(-50%);padding:18px 24px 20px;text-align:center;width:min(335px,88vw)}
+#arrivalCity .track{margin-top:13px;color:#82fff5}
+#liftBar{display:block;width:100%;height:100%;background:currentColor;transform-origin:left}
+.photoTitle{flex-wrap:wrap}
+@media(max-width:980px){#walkHint{bottom:calc(var(--gap) + 67px);font-size:12px}#bearing{display:none}}
+.touch #walkHint{bottom:calc(var(--bottom) + 59px);font-size:11px}
+.touch #boots{top:calc(var(--gap) + 63px);bottom:auto;padding:6px 10px;gap:7px;font-size:10px}
+.touch #walkState{font-size:11px}
+.touch #borough{padding:10px 12px}
+.touch #borough b{font-size:15px;margin-top:3px}
+.touch #borough small{font-size:9px;letter-spacing:.1em}
+@media(max-width:700px){
+ #hud #flightActions:has(#landBtn:not([hidden])) #orbitBtn{display:none}
+ #hud #flightActions:has(#landBtn:not([hidden])) svg:not(#streetPhoto svg){display:none}
+ #hud #flightActions:has(#landBtn:not([hidden])) button{padding:0 11px}
+ .touch #walkHint{top:calc(var(--gap) + 104px);bottom:auto;max-width:95vw;padding:5px 9px}
+}
+@media(max-height:490px){.touch #walkHint{top:var(--gap);bottom:auto;font-size:10px}.touch #bearing{display:none}}
+@media(max-height:490px) and (max-width:760px){.touch #walkHint{display:none}}
+body.walking[data-screen=play] #cameraBtn{display:inline-flex}
+body.walking #cameraBtn[aria-pressed=true]{border-color:#74e5ffb5;color:#98f8ff}
+#streetView{color:#f8fbff;font:600 13px system-ui;border-right:1px solid #a9d2e04f;padding-right:12px}
+.touch #streetView{font-size:11px;padding-right:7px}
+@media(max-width:1130px) and (min-height:491px){html:not(.touch) #walkHint{bottom:calc(var(--gap) + 65px)}}
+@media(max-width:374px){.touch body.walking #borough{padding:9px}.touch body.walking #tools{gap:3px}.touch body.walking #tools button{width:37px;height:37px}}
+#arrivalCity{bottom:calc(var(--bottom, 8px) + 3.5%);padding:12px 21px 14px}
+#arrivalCity .track{margin-top:10px}
+@media(max-height:520px){#arrivalCity{bottom:4%;padding:9px 15px;width:min(254px,76vw)}#arrivalCity small{display:none}#arrivalCity b{font-size:15px;margin-top:1px}}
+/* Cockpit-free street instrumentation. */
+#turboBtn,body.driving #cameraBtn,body.driving #boots{display:none!important}
+.touch body.walking #touchControls #turboBtn{
+ display:flex!important;width:calc(var(--action)*.82);height:calc(var(--action)*.82);
+ bottom:calc(var(--pad-bottom) + var(--action) + 9px);right:calc(var(--right) + 10px);
+ color:#94ffef;border:1px solid #59e5dfbb;background:radial-gradient(circle,#084658ba,#09213cbb)
+}
+#touchControls #turboBtn.held{background:#067f8cde;box-shadow:0 0 17px #46fff978}
+#turboBtn svg{width:22px;height:22px}
+#instruments #flightActions #seatBtn{background:linear-gradient(122deg,#173e57ed,#09132bed);border-color:#7ddffdba;color:#b4f5ff}
+#instruments #driveHud{--accent:#61f4ff;left:50%;bottom:var(--gap);transform:translateX(-50%);width:248px;padding:13px 20px 16px;border:1px solid #90edff55;background:linear-gradient(117deg,#051629ed,#051020dd);box-shadow:0 8px 36px #03091e66;font-family:var(--track)}
+#instruments #driveHud.fast{--accent:#ff975a;border-color:#ffa46a99}
+.driveTop,.driveDial{display:flex;align-items:center;gap:9px}
+.driveTop{color:var(--accent);letter-spacing:.16em;font-size:12px}
+#gear{margin-left:auto;padding:1px 6px;border:1px solid currentColor;border-radius:4px;font-size:11px}
+#carSpeed{font-size:39px;letter-spacing:.015em;line-height:1.26}
+.driveDial span{font:600 12px system-ui;color:#c8daec}
+#turboState{margin-left:auto;letter-spacing:.05em;font-size:11px;color:var(--accent)}
+.driveLine{height:5px;background:#b8d5ef27;margin-top:5px;mask-image:repeating-linear-gradient(90deg,#000 0 6px,transparent 6px 8px)}
+#rpm{display:block;height:100%;background:linear-gradient(90deg,#45cffc,var(--accent));transform-origin:left}
+@media(min-width:981px){body.walking #walkHint{bottom:calc(var(--gap) + 65px)}}
+.touch #instruments #driveHud{width:177px;bottom:calc(var(--bottom) + 58px);padding:8px 12px 10px}
+.touch #carSpeed{font-size:26px}.touch .driveTop,.touch #turboState{font-size:10px}
+.touch .driveDial{gap:4px}.touch .driveDial span{font-size:10px}
+@media(orientation:portrait), (max-height:540px) and (orientation:landscape){
+ .touch #instruments #driveHud{
+  display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;
+  bottom:calc(var(--bottom) + var(--stick) + 71px);padding:6px 12px 8px;width:min(68vw,252px);border-radius:13px
+ }
+ .touch .driveTop{flex-direction:column;align-items:flex-start;gap:2px;font-size:9px;letter-spacing:.04em}
+ .touch #gear{margin:0;padding:0 4px;font-size:9px}
+ .touch .driveLine{grid-column:1/-1;height:3px;margin-top:3px}
+ .touch #carSpeed{font-size:23px}
+ .touch .driveDial span,.touch #turboState{font-size:9px}
+ @media(max-width:365px){.touch #instruments #driveHud{column-gap:7px;padding:6px 10px}.touch #carSpeed{font-size:20px}}
+ .touch #walkHint{max-width:calc(100vw - 24px);white-space:normal;text-align:center;width:max-content}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .touch body.driving #instruments #driveHud{
+  left:calc(50% - 76px);bottom:var(--bottom);width:238px;height:47px;padding:4px 11px 6px
+ }
+ .touch body.driving #hud #flightActions{left:calc(50% + 53px);transform:none;bottom:var(--bottom)}
+ .touch body.driving .driveLine{margin-top:0}
+}
+@media(max-width:745px) and (orientation:landscape){
+ .touch body.driving #instruments #driveHud{width:204px;column-gap:7px;padding:4px 8px;left:calc(50% - 75px)}
+ .touch body.driving #hud #flightActions{left:calc(50% + 35px)}
+ .touch body.driving #carSpeed{font-size:19px}
+ .touch body.driving #seatBtn svg{display:none}
+}
+@media(max-width:620px) and (orientation:landscape){
+ .touch body.driving #instruments #driveHud{width:120px;left:calc(50% - 72px)}
+ .touch body.driving #hud #flightActions{left:calc(50% - 5px)}
+ .touch body.driving .driveTop{display:none}
+}
+

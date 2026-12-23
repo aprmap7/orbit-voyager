@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 646 202" role="img" aria-labelledby="name">
+ <title id="name">ORBIT VOYAGER</title>
+ <defs>
+  <linearGradient id="steel" x1="0" x2="0" y1="0" y2="1">
+   <stop stop-color="#fff"/><stop offset=".56" stop-color="#eef8ff"/><stop offset="1" stop-color="#b2cbe1"/>
+  </linearGradient>
+  <linearGradient id="trail"><stop stop-color="#ff7733"/><stop offset=".63" stop-color="#ffd593"/><stop offset="1" stop-color="#ff7a35"/></linearGradient>
+  <path id="o" fill-rule="evenodd" d="M21 0h40q19 0 19 20v40q0 20-19 20H21Q1 80 1 60V20Q1 0 21 0Zm4 17q-5 0-5 6v34q0 6 5 6h31q5 0 5-6V23q0-6-5-6Z"/>
+  <path id="r" fill-rule="evenodd" d="M0 0h60q18 0 18 19v17q0 16-16 18l21 26H59L39 55H19v25H0Zm19 17v21h35q5 0 5-5V22q0-5-5-5Z"/>
+ </defs>
+ <g fill="url(#steel)" transform="translate(18 8) skewX(-6)">
+  <g transform="scale(1.44 1.14)">
+   <use href="#o"/><use href="#r" x="93"/>
+   <path fill-rule="evenodd" transform="translate(188)" d="M0 0h58q18 0 18 17v9q0 11-9 13 12 3 12 14v10q0 17-18 17H0Zm19 16v16h33q5 0 5-5v-6q0-5-5-5Zm0 31v17h36q5 0 5-5v-7q0-5-5-5Z"/>
+   <path d="M283 0h20v80h-20zM318 0h106v17h-43v63h-20V17h-43Z"/>
+  </g>
+  <g transform="translate(2 111) scale(.988 .94)">
+   <path d="M0 0h22l25 56L72 0h22L57 80H37Z"/>
+   <use href="#o" x="96"/>
+   <path d="M178 0h24l23 32 24-32h23l-37 50v30h-20V50Z"/>
+   <path d="M255 80 294 0h21l40 80h-22l-7-15h-40l8-16h24l-14-28-28 59Z"/>
+   <path d="M381 0h59v17h-54q-7 0-7 7v32q0 7 7 7h36V48h-29V33h48v47h-60q-21 0-21-20V20q0-20 21-20Z"/>
+   <path d="M456 0h77v17h-58v14h52v16h-52v16h58v17h-77Z"/>
+   <use href="#r" x="548"/>
+  </g>
+ </g>
+ <path fill="url(#trail)" d="M136 12Q170 9 134 40C93 75-9 122 3 90Q5 83 19 71L20 76Q-15 113 84 63 162 20 136 12Z"/>
+ <circle cx="124" cy="40" r="6.7" fill="#ff9d4d"/>
+</svg>

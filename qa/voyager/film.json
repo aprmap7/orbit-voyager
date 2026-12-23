@@ -1,0 +1,742 @@
+{
+  "mode": "film",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "menu",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "hold",
+      "id": "earth",
+      "h": 16628.331923990783,
+      "speed": 0,
+      "alt": "",
+      "density": "",
+      "gl": 0,
+      "luminance": [
+        73.25,
+        75.55,
+        90.7
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "approach",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 239.0897688545965,
+      "heat": 0,
+      "stage": "dive",
+      "air": "진입 준비",
+      "bar": 1.841538269921537e-13,
+      "speed": 174.36932598220798,
+      "alt": "고도 239.1 km",
+      "density": "경계 · <0.001 mbar",
+      "gl": 0,
+      "luminance": [
+        65.78,
+        93.37,
+        141.25
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "hot",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 106.7857115273955,
+      "heat": 1,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.000002067070219400144,
+      "speed": 34.247370286983546,
+      "alt": "고도 106.8 km",
+      "density": "희박 · 0.00207 mbar",
+      "gl": 0,
+      "luminance": [
+        217.31,
+        144.07,
+        160.47
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "relay",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 53.8494450415119,
+      "heat": 0.20235304167008208,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.0013683756727854491,
+      "speed": 25.887625075147433,
+      "alt": "고도 53.8 km",
+      "density": "저밀도 · 1.37 mbar",
+      "gl": 0,
+      "luminance": [
+        152.08,
+        115.29,
+        153.2
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "above",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 13.931870614667787,
+      "heat": 0,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.18336639098227583,
+      "speed": 12.428487023812284,
+      "alt": "고도 13.9 km",
+      "density": "중밀도 · 0.18 bar",
+      "gl": 0,
+      "luminance": [
+        95.62,
+        116.37,
+        161.68
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "high",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 8.997364495918191,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.33594490147914535,
+      "speed": 9.56943350323119,
+      "alt": "고도 9.0 km",
+      "density": "중밀도 · 0.34 bar",
+      "gl": 0,
+      "luminance": [
+        76.27,
+        92.73,
+        141.82
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "between",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 5.741629951753566,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.5009086717481687,
+      "speed": 7.1210124613857735,
+      "alt": "고도 5.7 km",
+      "density": "중밀도 · 0.50 bar",
+      "gl": 0,
+      "luminance": [
+        72.57,
+        93,
+        146.06
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "deck",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 3.070432498655464,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.6951850584162751,
+      "speed": 4.195710209736553,
+      "alt": "고도 3.1 km",
+      "density": "중밀도 · 0.70 bar",
+      "gl": 0,
+      "luminance": [
+        69.16,
+        92.8,
+        146.11
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "cruise",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 1.657594622200122,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0.410883308775768,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        46.65,
+        84.96,
+        136.12
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street6.15",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": {
+        "total": 173,
+        "visible": 41,
+        "umbrellas": 19,
+        "pose": "boarding",
+        "player": true
+      },
+      "view": 0,
+      "lens": 61.58302529444104,
+      "stageCity": "landing",
+      "eye": 751.4327084032637,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.7514326990194604,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        46.5,
+        73.75,
+        117.6
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street5.46",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 0,
+        "umbrellas": 0,
+        "pose": "idle",
+        "player": false
+      },
+      "view": 0,
+      "lens": 66.19540425747206,
+      "stageCity": "landing",
+      "eye": 269.37350128495075,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.2693734933691303,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        71.3,
+        82.41,
+        113.1
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street4.92",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 0,
+        "umbrellas": 0,
+        "pose": "idle",
+        "player": false
+      },
+      "view": 0,
+      "lens": 68.77489816643899,
+      "stageCity": "landing",
+      "eye": 130.3281293866019,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.13032813002337207,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        103.53,
+        91.23,
+        117.23
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street4.56",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 0,
+        "umbrellas": 0,
+        "pose": "idle",
+        "player": false
+      },
+      "view": 0,
+      "lens": 68.97903052935602,
+      "stageCity": "landing",
+      "eye": 84.77674894248891,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.08477674579535233,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        80.19,
+        82.21,
+        110.08
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street4.01",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 60,
+        "umbrellas": 25,
+        "pose": "idle",
+        "player": false
+      },
+      "view": 0,
+      "lens": 67.77443690791104,
+      "stageCity": "landing",
+      "eye": 32.09602960900169,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.032096035144604684,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        77.54,
+        83.19,
+        110.37
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street3.53",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 41,
+        "umbrellas": 17,
+        "pose": "idle",
+        "player": false
+      },
+      "view": 0,
+      "lens": 66.10605370960403,
+      "stageCity": "landing",
+      "eye": 9.786396512583059,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.009786403229554708,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        75.69,
+        85.75,
+        113.44
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street2",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": {
+        "total": 173,
+        "visible": 41,
+        "umbrellas": 18,
+        "pose": "boarding",
+        "player": true
+      },
+      "view": 0,
+      "lens": 65.99941602891829,
+      "stageCity": "landing",
+      "eye": 2.6385852774633247,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.0026385764922451926,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        103.28,
+        128.71,
+        157.85
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street0",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 43,
+        "umbrellas": 21,
+        "pose": "idle",
+        "player": false
+      },
+      "view": 0,
+      "lens": 69,
+      "stageCity": "street",
+      "eye": 1.73,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.0017300092104051146,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 0.8267748614207665,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        80.8,
+        78.4,
+        103.54
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "passed": true,
+  "glb": 200,
+  "brand": [
+    "ORBIT VOYAGER · 태양계 탐사 시뮬레이터",
+    "ORBIT VOYAGER",
+    300,
+    0
+  ]
+}

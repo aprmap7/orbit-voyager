@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "rates": [
+    60,
+    30
+  ],
+  "pairs": 1152,
+  "sequential": 20,
+  "rings": 96,
+  "minClearanceKm": {
+    "warp": 2.3188407973343894,
+    "manual": 2.311433216157492,
+    "cross": 16.181999997750474
+  },
+  "max": {
+    "stationError": 0,
+    "arrivalError": 5.228331213091877e-9,
+    "rangeError": 6.318532541627064e-7,
+    "stationRotation": 0.10557766309334037,
+    "lookError": 5.551115123125783e-16,
+    "drift": 0
+  },
+  "counts": {},
+  "failures": []
+}

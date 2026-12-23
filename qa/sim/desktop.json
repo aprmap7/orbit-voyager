@@ -1,0 +1,91 @@
+{
+  "mode": "desktop",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "passed": true,
+  "errors": [],
+  "http": [],
+  "badRequests": [],
+  "warnings": [],
+  "measures": [],
+  "meta": {
+    "maps": {
+      "clouds": [
+        2048,
+        1024
+      ],
+      "night": [
+        2048,
+        1024
+      ],
+      "earth": [
+        4096,
+        2048
+      ],
+      "sun": [
+        2048,
+        1024
+      ],
+      "saturn": [
+        2048,
+        1024
+      ],
+      "moon": [
+        2048,
+        1024
+      ],
+      "mars": [
+        2048,
+        1024
+      ],
+      "mercury": [
+        2048,
+        1024
+      ],
+      "rings": [
+        4096,
+        10
+      ],
+      "jupiter": [
+        2048,
+        1024
+      ],
+      "uranus": [
+        2048,
+        1024
+      ],
+      "venus": [
+        2048,
+        1024
+      ],
+      "neptune": [
+        2048,
+        1024
+      ]
+    },
+    "logDepth": true,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1060 3GB (0x00001C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "resolution": [
+      1440,
+      900
+    ]
+  },
+  "warp": {
+    "frames": 1132,
+    "avgFPS": 145.65105506948018,
+    "p95": 11.200000000004366,
+    "max": 211,
+    "over33": 2,
+    "peak": 816121841.0712105,
+    "finish": 0,
+    "approachSpeed": 147593.7125393102,
+    "phases": [
+      "align",
+      "warp",
+      "approach",
+      "hold"
+    ]
+  }
+}

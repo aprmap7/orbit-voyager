@@ -1,0 +1,76 @@
+#journalBtn{position:relative}
+#journalBtn.newEntry::after{content:'';position:absolute;right:1px;top:1px;width:8px;height:8px;border-radius:100%;background:#ffa366;box-shadow:0 0 9px #ff8541}
+#destList .stamped i::before{content:'✓';display:block;position:absolute;right:-6px;bottom:-2px;border:1px solid #93dbff75;border-radius:50%;color:#c8fffa;background:#0e4250;font-size:11px;text-align:center;line-height:14px;width:14px;height:14px;z-index:1}
+#destList .moon.stamped i::before{transform:scale(1.35)}
+#destList [data-id=phobos] i,#destList [data-id=deimos] i{border-radius:40% 63% 42% 58%;--body:#aa8e77!important}
+#destList [data-id=titan] i{--body:#ffbf54!important}
+#destList [data-id=io] i{--body:#e8c360!important}
+#destList [data-id=triton] i{--body:#d2a298!important}
+#destList [data-id=enceladus] i{--body:#d5f4ff!important}
+#destList [data-id=mimas] i,#destList [data-id=oberon] i{--body:#9a8984!important}
+.dialog:has(#journal:not([hidden])){width:min(890px,94vw);background:linear-gradient(120deg,#101e32f7,#050b16f5)}
+#journal{font-variant-numeric:tabular-nums}
+.log-tools,.photoTitle,.caption{display:flex;align-items:center;gap:10px}
+.log-tools{justify-content:space-between;margin-bottom:17px}
+.log-tools>div{flex:1;max-width:355px}
+.log-tools b{font-size:15px;font-weight:620;color:#e9f5ff}
+#stampBar{background:linear-gradient(90deg,#ef7335,#ffa364);transform-origin:left}
+#journal :is(button:not(.stamp),a){display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:650;padding:9px 14px;min-height:40px;border-radius:9px;color:#e8f4ff;background:#95b9e710;border:1px solid #a1cdff3b;font-size:14px;text-decoration:none;white-space:nowrap}
+#journal button#takePhoto{background:#ff934e;color:#1a0f08}
+#takePhoto svg{width:20px;height:20px}
+#album{display:grid;gap:9px;grid-template-columns:repeat(4,minmax(0,1fr))}
+#album .stamp{position:relative;height:clamp(92px,12vh,130px);isolation:isolate;overflow:hidden;justify-content:flex-start;align-items:flex-end;border:1px dashed #bbd5ff32;background:linear-gradient(137deg,#1524389e,#08111d8a);border-radius:10px;text-align:left}
+#album .stamp.visited{border:1px solid #72d6ff59;background:#000}
+.stamp img{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;z-index:-2}
+.stamp:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#030b19 0%,#030b19b0 18%,transparent 54%);z-index:-1}
+.stamp:not(.visited):before{content:'';position:absolute;top:14%;left:50%;transform:translateX(-50%);height:39%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 18% 18%,var(--orb),#0b1527 75%);box-shadow:inset 1px 1px 1px var(--orb);opacity:.56}
+.stamp span{display:flex;justify-content:space-between;align-items:center;gap:5px;padding:9px 11px;width:100%;font-size:15px}
+.stamp small{font-size:12px;color:#a4b7cd}
+.stamp i{position:absolute;top:8px;right:8px;background:#0f2e39cb;border:1px solid #83f6e5;color:#affff6;font-size:15px;width:22px;height:22px;line-height:19px;text-align:center;border-radius:50%;font-style:normal}
+#album .stamp:hover,#journal :is(button:not(.stamp),a):hover,#journal button[aria-pressed=true]{border-color:#ffae6b;background-color:#ff8a3324}
+#photoView img{display:block;max-height:49dvh;object-fit:contain;width:100%;background:#000;border-radius:10px;margin:12px 0}
+.photoTitle strong{margin-right:auto;font-size:18px}
+.caption{flex-wrap:wrap;font-size:14px;color:#cbd9ea}
+.caption span{margin-right:auto}
+#logHint{font-size:14px}
+#scrim article{scrollbar-width:thin;scrollbar-color:#57718a #0e1728}
+@media(max-width:760px){
+ .dialog:has(#journal:not([hidden])){padding:21px 16px}
+ #album{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+ .stamp span{padding:8px;font-size:14px}
+ #album .stamp{height:97px}
+ #journal :is(button:not(.stamp),a){padding:7px 10px;font-size:13px}
+ .log-tools{margin-bottom:12px}
+ .log-tools b{font-size:14px}
+ .photoTitle,.caption{gap:6px}
+ #logHint{font-size:13px}
+}
+@media(max-width:550px){
+ #album{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .touch #tools{gap:5px}
+ .touch body #infoBtn{min-width:0;max-width:calc(100vw - 234px);padding:0 10px}
+ .touch .planet-heading b{white-space:nowrap;font-size:15px}
+ .touch .planet-heading span{max-width:54px}
+ #journal button#takePhoto{font-size:13px}
+ #photoView .photoTitle{flex-wrap:wrap}
+ .photoTitle strong{font-size:16px}
+ #photoView img{max-height:43dvh}
+}
+@media(max-width:379px){
+ .touch body #infoBtn{max-width:calc(100vw - 201px);padding:0 7px}
+ .touch #tools{gap:4px}
+ .touch #tools .icon{width:38px;height:40px}
+ .touch #infoBtn .planet-heading span{display:none}
+ .touch .planet-heading b{font-size:14px}
+ .stamp small{font-size:11px}
+ #takePhoto svg{display:none}
+}
+@media(orientation:landscape) and (max-height:520px){
+ #album{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #album .stamp{height:83px}
+ .dialog:has(#journal:not([hidden])){padding-top:13px}
+ #photoView img{height:53dvh}
+ .touch #destList{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .touch #destList button{min-height:45px}
+}
+

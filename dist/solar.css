@@ -1,0 +1,48 @@
+
+/* A small orbital chart doubles as a launch-point picker. */
+#atlas{
+  --item:clamp(40px,4vw,76px);position:absolute;bottom:var(--base);left:48%;
+  transform:translateX(-50%);height:49px;display:flex;align-items:center;isolation:isolate;
+}
+#atlas::before{content:'';position:absolute;height:1px;top:50%;left:4%;right:4%;background:#b8dbff54;z-index:-1}
+#atlas button{height:100%;width:var(--item);position:relative}
+#atlas i{
+  position:relative;display:block;width:var(--diameter);height:var(--diameter);border-radius:50%;
+  background:radial-gradient(circle at 25% 31%,#fff7,transparent 39%),
+    radial-gradient(circle at 22% 30%,transparent 30%,#08102955 56%,#030716f5 85%),var(--planet);
+  box-shadow:inset 1px 0 2px #ffffff91,0 0 8px #080e19;transition:transform .2s;
+}
+#atlas button::after{content:'';position:absolute;width:36px;height:36px;border:1.5px solid transparent;border-radius:50%;transition:.2s}
+#atlas button[aria-pressed=true]::after{border-color:var(--planet);box-shadow:0 0 12px #b6cfff19}
+#atlas button:hover:not(:disabled) i{transform:scale(1.19)}
+#atlas button:first-child i{background:radial-gradient(ellipse at 40% 36%,#fff8b1,#ffae2d 55%,#fa5408);box-shadow:0 0 12px #ff822da6,0 0 24px #fa6c3361}
+#atlas button:nth-child(4) i{background:radial-gradient(circle at 22% 34%,#b9f4fc77,transparent 24%,#0a173079 69%,#060f21 93%),linear-gradient(104deg,#2979d5 35%,#b3ddc8 36%,#97bba2 57%,#68b9e9 59%);border:1px solid #92dfff}
+#atlas button:nth-child(7) i{background:radial-gradient(circle at 23% 36%,transparent 21%,#37160766 59%,#050c19 95%),repeating-linear-gradient(7deg,#f7d5b1 0 3px,#c37f52 3px 5px,#f3e8d4 5px 7px)}
+#atlas :is(button:nth-child(8),button:nth-child(9)) i::before{content:'';position:absolute;inset:35% -37%;border:2px solid var(--planet);border-radius:100%;transform:rotate(-23deg)}
+#atlas button:nth-child(9) i::before{transform:rotate(74deg);border-width:1px}
+#atlas :is(button:nth-child(6),button:last-child) i{
+  background:none;box-shadow:none;width:3px;height:3px;background:var(--planet);
+  box-shadow:-6px -3px #ffeed2,0 -6px #dabda5,-4px 5px #c3aca0,6px 7px var(--planet),5px -7px #9caaae,7px 1px #fff7e5,1px 9px #879dbe,-6px -9px #90949a;
+}
+#atlas button:disabled{cursor:default}
+#sector-id{font-size:11px}
+@media(max-width:1100px){
+#atlas{left:45%;--item:38px}
+#sector-id{font-size:10px;letter-spacing:.11em}
+}
+@media(max-width:890px) and (orientation:landscape),(max-height:570px) and (orientation:landscape){
+#atlas{display:none}
+}
+@media(orientation:portrait){
+#atlas{display:none}
+#preview #sector-id{font-size:9px}
+}
+.touch #preview #sector-id{font-size:9px;letter-spacing:.08em}
+@media(orientation:portrait){
+.touch #event{top:max(38%,calc(var(--top) + 220px))}
+}
+@media(orientation:landscape) and (max-height:560px){
+.touch #event{top:max(37%,125px)}
+}
+@media(orientation:landscape) and (max-width:650px){
+}

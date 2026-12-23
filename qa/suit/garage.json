@@ -1,0 +1,158 @@
+{
+  "mode": "garage",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "car-1",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 37,
+        "umbrellas": 17,
+        "pose": "drive",
+        "player": false
+      },
+      "view": 1,
+      "lens": 68.2,
+      "stageCity": "street",
+      "eye": 1.73,
+      "x": -5.85,
+      "z": -3.72,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.0017300093932135496,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        80.31,
+        67.85,
+        84.55
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "car-2",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 38,
+        "umbrellas": 18,
+        "pose": "drive",
+        "player": false
+      },
+      "view": 1,
+      "lens": 68.2,
+      "stageCity": "street",
+      "eye": 1.73,
+      "x": 52.3,
+      "z": -42.8,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.0017300093932135496,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        66.54,
+        65.8,
+        81.48
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "passed": true,
+  "glb": 200,
+  "cars": [
+    {
+      "start": {
+        "x": -2.517531518346599,
+        "z": -3.740996137093385,
+        "d": 3.33253462382406,
+        "id": 1
+      },
+      "name": "VESPER",
+      "stop": {
+        "id": 1,
+        "x": -16.794916246331873,
+        "z": -4.408595763757038,
+        "s": 3.7008051896416294e-17
+      },
+      "reverse": "R",
+      "exit": {
+        "x": -14.17126728885323,
+        "z": -2.329753362041001,
+        "d": 1.91
+      }
+    },
+    {
+      "start": {
+        "x": 55.969120108790364,
+        "z": -43.27790042681806,
+        "d": 3.700112321360355,
+        "id": 2
+      },
+      "name": "PULSE R",
+      "stop": {
+        "id": 2,
+        "x": 52.3,
+        "z": -31.566029039999933,
+        "s": 0
+      },
+      "reverse": "R",
+      "exit": {
+        "x": 54.209999999999994,
+        "z": -34.43018264999996,
+        "d": 1.9099999999999966
+      }
+    }
+  ],
+  "gl": 0
+}

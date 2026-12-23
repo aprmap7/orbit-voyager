@@ -1,0 +1,612 @@
+{
+  "mode": "views",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "heat",
+      "phase": "air",
+      "id": "earth",
+      "h": 153.18539941973995,
+      "heat": 0.5360124506730223,
+      "stage": "dive",
+      "air": "진입 준비",
+      "bar": 6.96344478751955e-9,
+      "speed": 33.62605871050889,
+      "alt": "고도 153.7 km",
+      "density": "경계 · <0.001 mbar",
+      "gl": 0,
+      "luminance": [
+        191.37,
+        184.96,
+        200.67
+      ],
+      "resolution": [
+        1404,
+        878
+      ]
+    },
+    {
+      "name": "earth-high",
+      "phase": "air",
+      "id": "earth",
+      "h": 4.993172401076663,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.5490881946398094,
+      "speed": 6.533868031074412,
+      "alt": "고도 5.3 km",
+      "density": "중밀도 · 0.53 bar",
+      "gl": 0,
+      "luminance": [
+        162.88,
+        183,
+        177.69
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "earth-cloud",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6499999965617462,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.1699999999992374,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        162.68,
+        181.57,
+        174.24
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "earth-low",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.649999994371683,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.17,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        167.17,
+        186.01,
+        178.16
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "mars-cloud",
+      "phase": "air",
+      "id": "mars",
+      "h": 21.844156672422287,
+      "heat": 0,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.000807091424036575,
+      "speed": 13.835687398294096,
+      "alt": "고도 21.9 km",
+      "density": "희박 · 0.802 mbar",
+      "gl": 0,
+      "luminance": [
+        216.88,
+        160.2,
+        113.03
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "mars-low",
+      "phase": "air",
+      "id": "mars",
+      "h": 3.3999999976449544,
+      "heat": 0,
+      "stage": "fly",
+      "air": "먼지층",
+      "bar": 0.004452536600514213,
+      "speed": 1.3499999981052906,
+      "alt": "고도 3.4 km",
+      "density": "저밀도 · 4.45 mbar",
+      "gl": 0,
+      "luminance": [
+        213.78,
+        152.44,
+        104.8
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "venus-upper",
+      "phase": "air",
+      "id": "venus",
+      "h": 111.21904824015746,
+      "heat": 0.9309590101646,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.004478426208299493,
+      "speed": 31.639304686369975,
+      "alt": "고도 112.6 km",
+      "density": "저밀도 · 3.95 mbar",
+      "gl": 0,
+      "luminance": [
+        241.34,
+        219.97,
+        180.65
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "venus-cloud",
+      "phase": "air",
+      "id": "venus",
+      "h": 65.21328975833057,
+      "heat": 0.1291676686618879,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.27230661672064604,
+      "speed": 18.926101468343553,
+      "alt": "고도 65.7 km",
+      "density": "중밀도 · 0.26 bar",
+      "gl": 0,
+      "luminance": [
+        229.47,
+        207.31,
+        160.08
+      ],
+      "resolution": [
+        1375,
+        860
+      ]
+    },
+    {
+      "name": "venus-flash",
+      "phase": "air",
+      "id": "venus",
+      "h": 40.00000000344335,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 2.5866406969054223,
+      "speed": 1.3499999999793542,
+      "alt": "고도 40.0 km",
+      "density": "고밀도 · 2.59 bar",
+      "gl": 0,
+      "luminance": [
+        232.83,
+        209.97,
+        157.75
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "venus-low",
+      "phase": "air",
+      "id": "venus",
+      "h": 40.000000001971785,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 2.5866406969054223,
+      "speed": 1.349999999999462,
+      "alt": "고도 40.0 km",
+      "density": "고밀도 · 2.59 bar",
+      "gl": 0,
+      "luminance": [
+        230.74,
+        203.41,
+        137.97
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "jupiter-storm",
+      "phase": "air",
+      "id": "jupiter",
+      "h": 104.68978663663438,
+      "heat": 0,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.02070459745221101,
+      "speed": 66.2481655918642,
+      "alt": "고도 105.5 km",
+      "density": "저밀도 · 20.1 mbar",
+      "gl": 0,
+      "luminance": [
+        213.72,
+        172.84,
+        146.76
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "jupiter-cloud",
+      "phase": "air",
+      "id": "jupiter",
+      "h": 3.1152054547710577,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.8910292910679447,
+      "speed": 37.0847688384415,
+      "alt": "고도 3.9 km",
+      "density": "중밀도 · 0.86 bar",
+      "gl": 0,
+      "luminance": [
+        125.68,
+        79.76,
+        57.8
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "jupiter-warning",
+      "phase": "air",
+      "id": "jupiter",
+      "h": -43.454823679465335,
+      "heat": 0,
+      "stage": "recover",
+      "air": "자동 상승",
+      "bar": 4.999999999999999,
+      "speed": 6.399999999922527,
+      "alt": "고도 -43.5 km",
+      "density": "고밀도 · 5.00 bar",
+      "gl": 0,
+      "luminance": [
+        146.16,
+        100.58,
+        76.51
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "jupiter-low",
+      "phase": "air",
+      "id": "jupiter",
+      "h": 97.04999994472018,
+      "heat": 0,
+      "stage": "fly",
+      "air": "상층 대기",
+      "bar": 0.027475943349658513,
+      "speed": 6.399999999999984,
+      "alt": "고도 97.0 km",
+      "density": "저밀도 · 27.5 mbar",
+      "gl": 0,
+      "luminance": [
+        210.71,
+        181.46,
+        157.18
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "saturn-storm",
+      "phase": "air",
+      "id": "saturn",
+      "h": 142.96219253856543,
+      "heat": 0,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.08142209205710073,
+      "speed": 102.06171297482686,
+      "alt": "고도 143.0 km",
+      "density": "저밀도 · 81.4 mbar",
+      "gl": 0,
+      "luminance": [
+        215.21,
+        198.94,
+        169.14
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "saturn-cloud",
+      "phase": "air",
+      "id": "saturn",
+      "h": -22.032395790440205,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 1.4718693498094528,
+      "speed": 55.42336018109193,
+      "alt": "고도 -22.0 km",
+      "density": "고밀도 · 1.47 bar",
+      "gl": 0,
+      "luminance": [
+        169.87,
+        147.25,
+        106.81
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "saturn-warning",
+      "phase": "air",
+      "id": "saturn",
+      "h": -91.73796095665602,
+      "heat": 0,
+      "stage": "recover",
+      "air": "자동 상승",
+      "bar": 4.999999999999999,
+      "speed": 8.599999999895436,
+      "alt": "고도 -91.7 km",
+      "density": "고밀도 · 5.00 bar",
+      "gl": 0,
+      "luminance": [
+        157.72,
+        134.77,
+        96.47
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "saturn-low",
+      "phase": "air",
+      "id": "saturn",
+      "h": 187.54999992433295,
+      "heat": 0.00008658419845853287,
+      "stage": "fly",
+      "air": "상층 대기",
+      "bar": 0.03724078016309386,
+      "speed": 8.59999999999995,
+      "alt": "고도 187.6 km",
+      "density": "저밀도 · 37.2 mbar",
+      "gl": 0,
+      "luminance": [
+        217.9,
+        202.65,
+        172.35
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "uranus-storm",
+      "phase": "air",
+      "id": "uranus",
+      "h": 101.07153330796427,
+      "heat": 0,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.027060028055221418,
+      "speed": 63.4964804085299,
+      "alt": "고도 101.1 km",
+      "density": "저밀도 · 27.1 mbar",
+      "gl": 0,
+      "luminance": [
+        149.43,
+        194.69,
+        196.65
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "uranus-cloud",
+      "phase": "air",
+      "id": "uranus",
+      "h": -2.448360193786357,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 1.0913783437596596,
+      "speed": 34.18580057982661,
+      "alt": "고도 -1.3 km",
+      "density": "중밀도 · 1.05 bar",
+      "gl": 0,
+      "luminance": [
+        52.19,
+        125.3,
+        132.57
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "uranus-warning",
+      "phase": "air",
+      "id": "uranus",
+      "h": -45.06426156208909,
+      "heat": 0,
+      "stage": "recover",
+      "air": "자동 상승",
+      "bar": 4.999999999999999,
+      "speed": 5.399999999935446,
+      "alt": "고도 -45.1 km",
+      "density": "고밀도 · 5.00 bar",
+      "gl": 0,
+      "luminance": [
+        64.35,
+        136.53,
+        142.89
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "uranus-low",
+      "phase": "air",
+      "id": "uranus",
+      "h": 96.19999987236224,
+      "heat": 0,
+      "stage": "fly",
+      "air": "상층 대기",
+      "bar": 0.032202400300562095,
+      "speed": 5.399999999999972,
+      "alt": "고도 96.2 km",
+      "density": "저밀도 · 32.2 mbar",
+      "gl": 0,
+      "luminance": [
+        151.64,
+        195.8,
+        197.62
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "neptune-storm",
+      "phase": "air",
+      "id": "neptune",
+      "h": 99.32213784472697,
+      "heat": 0,
+      "stage": "dive",
+      "air": "상층 대기",
+      "bar": 0.008829776164937063,
+      "speed": 58.26128109386576,
+      "alt": "고도 99.3 km",
+      "density": "저밀도 · 8.83 mbar",
+      "gl": 0,
+      "luminance": [
+        121.47,
+        133.81,
+        189.64
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "neptune-cloud",
+      "phase": "air",
+      "id": "neptune",
+      "h": 6.004181678628811,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.751327667801674,
+      "speed": 31.846551477714694,
+      "alt": "고도 6.2 km",
+      "density": "중밀도 · 0.74 bar",
+      "gl": 0,
+      "luminance": [
+        7.77,
+        48.5,
+        115.18
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "neptune-warning",
+      "phase": "air",
+      "id": "neptune",
+      "h": -33.79819590945044,
+      "heat": 0,
+      "stage": "recover",
+      "air": "자동 상승",
+      "bar": 4.999999999999998,
+      "speed": 5.699999999930062,
+      "alt": "고도 -33.8 km",
+      "density": "고밀도 · 5.00 bar",
+      "gl": 0,
+      "luminance": [
+        16.26,
+        59.13,
+        131.45
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "neptune-low",
+      "phase": "air",
+      "id": "neptune",
+      "h": 78.14999985060058,
+      "heat": 0,
+      "stage": "fly",
+      "air": "상층 대기",
+      "bar": 0.02419937260839317,
+      "speed": 5.699999999999993,
+      "alt": "고도 78.2 km",
+      "density": "저밀도 · 24.2 mbar",
+      "gl": 0,
+      "luminance": [
+        128.69,
+        135.01,
+        183.93
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "trips": 42,
+  "recoveries": 24,
+  "earlyExit": 42,
+  "skims": 42,
+  "orbits": 42,
+  "manual": 42,
+  "queued": 42
+}

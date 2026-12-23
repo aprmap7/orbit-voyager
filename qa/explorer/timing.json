@@ -1,0 +1,72 @@
+{
+  "mode": "timing",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [],
+  "passed": true,
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1060 3GB (0x00001C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "segments": {
+    "landing": {
+      "samples": 992,
+      "duration": 7577.800000000001,
+      "fps": 130.9087070125894,
+      "p95": 16.30000000000109,
+      "max": 22.799999999999272,
+      "over33": 0,
+      "peakAt": 6.182800000000001,
+      "maxLensChange": 0.1370659086454964,
+      "maxPeople": 68
+    },
+    "takeoff": {
+      "samples": 1038,
+      "duration": 7599.999999999996,
+      "fps": 136.5789473684211,
+      "p95": 16.599999999998545,
+      "max": 27.69999999999709,
+      "over33": 0,
+      "peakAt": 6.910999999999969,
+      "maxLensChange": 0.116461858613647,
+      "maxPeople": 70
+    },
+    "view": {
+      "samples": 137,
+      "duration": 955.5,
+      "fps": 143.3804290947148,
+      "p95": 11.19999999999709,
+      "max": 22.200000000000728,
+      "over33": 0,
+      "peakAt": 0,
+      "maxLensChange": 0.12590089403978766,
+      "maxPeople": 42
+    },
+    "walk": {
+      "samples": 782,
+      "duration": 5316.799999999999,
+      "fps": 147.08095094793865,
+      "p95": 11.200000000000728,
+      "max": 33.39999999999782,
+      "over33": 0,
+      "peakAt": 0,
+      "maxLensChange": 0.3569853935827183,
+      "maxPeople": 45
+    },
+    "hover": {
+      "samples": 331,
+      "duration": 2461.2000000000007,
+      "fps": 134.48724199577438,
+      "p95": 16.5,
+      "max": 22.200000000000728,
+      "over33": 0,
+      "peakAt": 0,
+      "maxLensChange": 0.030091764469034388,
+      "maxPeople": 37
+    }
+  },
+  "gl": 0
+}

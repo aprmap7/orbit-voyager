@@ -1,0 +1,524 @@
+{
+  "mode": "atlas",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "menu",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "hold",
+      "id": "earth",
+      "h": 16628.331923990783,
+      "speed": 0,
+      "alt": "",
+      "density": "",
+      "gl": 0,
+      "luminance": [
+        73.13,
+        75.37,
+        90.39
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "destination-earth",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "hold",
+      "id": "earth",
+      "h": 16628.331923999478,
+      "speed": 0,
+      "alt": "0.0001537 AU",
+      "density": "22,999 km",
+      "gl": 0,
+      "luminance": [
+        79.19,
+        90.72,
+        117.02
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "destination-saturn",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "hold",
+      "id": "saturn",
+      "h": 253309.19999998785,
+      "speed": 0,
+      "alt": "0.00208 AU",
+      "density": "311,541 km",
+      "gl": 0,
+      "luminance": [
+        67.75,
+        63.12,
+        56.9
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "destination-titan",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "hold",
+      "id": "titan",
+      "h": 6720.12360003416,
+      "speed": 0,
+      "alt": "0.0000621 AU",
+      "density": "9,295 km",
+      "gl": 0,
+      "luminance": [
+        100.89,
+        74.52,
+        36.94
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "weather-venus",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "venus",
+      "h": 41.08158113553054,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름 아래",
+      "bar": 2.348531552483502,
+      "speed": 4.071651722053764,
+      "alt": "고도 41.3 km",
+      "density": "고밀도 · 2.31 bar",
+      "gl": 0,
+      "luminance": [
+        231.37,
+        204.82,
+        140.59
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "weather-mars",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "mars",
+      "h": 4.226001072060626,
+      "heat": 0,
+      "stage": "dive",
+      "air": "먼지층",
+      "bar": 0.004124696226500936,
+      "speed": 3.1648632119443416,
+      "alt": "고도 4.3 km",
+      "density": "저밀도 · 4.09 mbar",
+      "gl": 0,
+      "luminance": [
+        214.94,
+        154.31,
+        106.7
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "weather-jupiter",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "jupiter",
+      "h": 23.826742040910176,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.41375886383689736,
+      "speed": 44.55780496066331,
+      "alt": "고도 24.3 km",
+      "density": "중밀도 · 0.41 bar",
+      "gl": 0,
+      "luminance": [
+        147.04,
+        106.72,
+        83.03
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "weather-saturn",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "saturn",
+      "h": 8.61760222621524,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.8596877794639904,
+      "speed": 66.54275227811641,
+      "alt": "고도 10.8 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        148.64,
+        124.72,
+        85.19
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "weather-uranus",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "uranus",
+      "h": 17.3691576566016,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.5377685247564139,
+      "speed": 41.39395542127202,
+      "alt": "고도 17.4 km",
+      "density": "중밀도 · 0.54 bar",
+      "gl": 0,
+      "luminance": [
+        61.74,
+        133.7,
+        140.3
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "weather-neptune",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "neptune",
+      "h": 23.546127892626828,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.325874092225275,
+      "speed": 38.19302395620562,
+      "alt": "고도 24.4 km",
+      "density": "중밀도 · 0.31 bar",
+      "gl": 0,
+      "luminance": [
+        46.88,
+        73.95,
+        146.31
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "weather-earth",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": true
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 2.684262557881084,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.7289177467767197,
+      "speed": 3.575945341600227,
+      "alt": "고도 2.8 km",
+      "density": "중밀도 · 0.72 bar",
+      "gl": 0,
+      "luminance": [
+        56.15,
+        91.62,
+        141.53
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "firstperson",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": {
+        "total": 173,
+        "visible": 42,
+        "umbrellas": 20,
+        "pose": "idle",
+        "player": false
+      },
+      "view": 0,
+      "lens": 69,
+      "stageCity": "street",
+      "eye": 1.73,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.001730006760226388,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        81.06,
+        79.23,
+        104.4
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "cockpit",
+      "model": {
+        "source": "Soldier.glb",
+        "bones": 49,
+        "skins": 2,
+        "clips": [
+          "Idle",
+          "Run",
+          "TPose",
+          "Walk"
+        ],
+        "active": "Idle",
+        "shadow": false
+      },
+      "people": null,
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6500000026717316,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0.246,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        47.88,
+        92.02,
+        145.9
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "passed": true,
+  "glb": 200,
+  "brand": [
+    "ORBIT VOYAGER · 태양계 탐사 시뮬레이터",
+    "ORBIT VOYAGER",
+    300,
+    0
+  ],
+  "bodies": [
+    "sun",
+    "mercury",
+    "venus",
+    "earth",
+    "moon",
+    "mars",
+    "phobos",
+    "deimos",
+    "belt",
+    "jupiter",
+    "io",
+    "europa",
+    "ganymede",
+    "callisto",
+    "saturn",
+    "titan",
+    "enceladus",
+    "mimas",
+    "uranus",
+    "titania",
+    "oberon",
+    "neptune",
+    "triton",
+    "kuiper"
+  ]
+}

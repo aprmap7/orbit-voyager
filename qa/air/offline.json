@@ -1,0 +1,191 @@
+{
+  "mode": "offline",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "start",
+      "phase": "hold",
+      "id": "earth",
+      "h": 16628.331923990783,
+      "speed": 0,
+      "alt": "0.0001537 AU",
+      "density": "22,999 km",
+      "gl": 0,
+      "luminance": [
+        78.84,
+        88.83,
+        113.57
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "heat",
+      "phase": "air",
+      "id": "earth",
+      "h": 150.4550412256085,
+      "heat": 0.5964450829872012,
+      "stage": "dive",
+      "air": "진입 준비",
+      "bar": 9.734609922673898e-9,
+      "speed": 33.96533019170675,
+      "alt": "고도 150.8 km",
+      "density": "경계 · <0.001 mbar",
+      "gl": 0,
+      "luminance": [
+        193.79,
+        185.45,
+        200.76
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "cloud",
+      "phase": "air",
+      "id": "earth",
+      "h": 10.528409688337888,
+      "heat": 0,
+      "stage": "dive",
+      "air": "구름층",
+      "bar": 0.278408331817318,
+      "speed": 10.58585904827441,
+      "alt": "고도 10.9 km",
+      "density": "중밀도 · 0.26 bar",
+      "gl": 0,
+      "luminance": [
+        216.39,
+        219.17,
+        224.16
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "low",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6500000005253241,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.1699999992294983,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        163.75,
+        183.32,
+        176.42
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "journal",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.650000006312439,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.1699999999988266,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        173.62,
+        189.05,
+        189.36
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "cockpit",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6499999998868589,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.169999999999555,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        174.1,
+        190.03,
+        187.7
+      ],
+      "resolution": [
+        1181,
+        738
+      ]
+    },
+    {
+      "name": "back",
+      "phase": "hold",
+      "id": "earth",
+      "h": 16628.331924004415,
+      "speed": 0,
+      "alt": "0.0001537 AU",
+      "density": "22,999 km",
+      "gl": 0,
+      "luminance": [
+        67.69,
+        75.27,
+        94.25
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "passed": true,
+  "restore": [
+    {
+      "air": false,
+      "fp": true,
+      "chars": 64695
+    },
+    {
+      "air": true,
+      "fp": true,
+      "height": 1.650000000000022,
+      "chars": 59019
+    },
+    {
+      "air": true,
+      "fp": false,
+      "height": 1.650000000000022,
+      "chars": 61203
+    },
+    {
+      "air": false,
+      "fp": false,
+      "chars": 72219
+    }
+  ]
+}

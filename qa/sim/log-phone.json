@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "mode": "phone",
+  "errors": [],
+  "http": [],
+  "failed": [],
+  "warnings": [],
+  "photoStats": [
+    {
+      "bytes": 52571,
+      "width": 585,
+      "height": 996,
+      "contrast": 48.656253867108944
+    },
+    {
+      "bytes": 40983,
+      "width": 585,
+      "height": 996,
+      "contrast": 60.758743988960575
+    }
+  ],
+  "shortBrake": true,
+  "shortBoost": true,
+  "restored": true
+}

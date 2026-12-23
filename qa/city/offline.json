@@ -1,0 +1,326 @@
+{
+  "mode": "offline",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [
+    {
+      "name": "low",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.649999990771903,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.1699999999994217,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        163.33,
+        182.03,
+        174.21
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "street",
+      "stageCity": "street",
+      "eye": 1.73,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.001730002622025495,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        78.25,
+        76.68,
+        99.43
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "journal",
+      "stageCity": "street",
+      "eye": 1.73,
+      "x": 0,
+      "z": 23,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.001730002622025495,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        82.71,
+        73.54,
+        94.71
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "walk",
+      "stageCity": "street",
+      "eye": 1.7283516862909887,
+      "x": 0,
+      "z": -10.432965816240136,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.0017283567740378203,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        48.66,
+        61.87,
+        87.93
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "high",
+      "stageCity": "street",
+      "eye": 21.004735970577332,
+      "x": 2.4997900350259497,
+      "z": -8.922777841692847,
+      "phase": "city",
+      "id": "earth",
+      "h": 0.021004738623560115,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 0,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        76.75,
+        81.78,
+        101.4
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "returned",
+      "phase": "air",
+      "id": "earth",
+      "h": 1.6499999976567779,
+      "heat": 0,
+      "stage": "fly",
+      "air": "구름 아래",
+      "bar": 0.827545654870595,
+      "speed": 1.17,
+      "alt": "고도 1.7 km",
+      "density": "중밀도 · 0.83 bar",
+      "gl": 0,
+      "luminance": [
+        167.18,
+        186.11,
+        177.05
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "orbit",
+      "phase": "hold",
+      "id": "earth",
+      "h": 16628.331923992442,
+      "speed": 0,
+      "alt": "0.0001537 AU",
+      "density": "22,999 km",
+      "gl": 0,
+      "luminance": [
+        79.58,
+        89.82,
+        114.75
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "mars",
+      "phase": "hold",
+      "id": "mars",
+      "h": 8846.595000001098,
+      "speed": 0,
+      "alt": "0.0000818 AU",
+      "density": "12,236 km",
+      "gl": 0,
+      "luminance": [
+        102.56,
+        53.62,
+        41.08
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    },
+    {
+      "name": "restored",
+      "phase": "hold",
+      "id": "earth",
+      "h": 16628.331923990783,
+      "speed": 0,
+      "alt": "",
+      "density": "",
+      "gl": 0,
+      "luminance": [
+        82.39,
+        73.36,
+        94.46
+      ],
+      "resolution": [
+        1440,
+        900
+      ]
+    }
+  ],
+  "passed": true,
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1060 3GB (0x00001C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "initial": {
+    "x": 0,
+    "z": 23,
+    "y": 0,
+    "yaw": 0,
+    "pitch": 0.112,
+    "speed": 0,
+    "vy": 0,
+    "hover": false,
+    "grounded": true
+  },
+  "jump": {
+    "x": 0,
+    "z": 23,
+    "y": 1.124402925,
+    "yaw": 0,
+    "pitch": 0.112,
+    "speed": 0,
+    "vy": 2.963750000000004,
+    "hover": false,
+    "grounded": false
+  },
+  "perf": {
+    "count": 900,
+    "fps": 179.9964000719986,
+    "p95": 5.700000000004366,
+    "max": 6.299999999995634,
+    "over33": 0,
+    "view": [
+      1440,
+      900
+    ],
+    "rain": 0.06300000101327896
+  },
+  "walk": {
+    "x": 0,
+    "z": -10.431471951930401,
+    "y": 0,
+    "yaw": 0,
+    "pitch": 0.112,
+    "speed": 0.052871906706470934,
+    "vy": 0,
+    "hover": false,
+    "grounded": true
+  },
+  "look": {
+    "x": 0,
+    "z": -10.434850798469965,
+    "y": 0,
+    "yaw": -0.544,
+    "pitch": 0.3648,
+    "speed": 1.113644500343256e-12,
+    "vy": 0,
+    "hover": false,
+    "grounded": true
+  },
+  "hover": {
+    "x": 2.499790035024299,
+    "z": -8.922777841693845,
+    "y": 19.25085720659813,
+    "yaw": -0.544,
+    "pitch": 0.3648,
+    "speed": 5.144709576938127e-11,
+    "vy": 0.013078772557128353,
+    "hover": true,
+    "grounded": false
+  },
+  "down": {
+    "x": 2.499790035030461,
+    "z": -8.922777841690126,
+    "y": 0,
+    "yaw": -0.544,
+    "pitch": 0.3648,
+    "speed": 6.7196411781994e-20,
+    "vy": 0,
+    "hover": false,
+    "grounded": true
+  },
+  "restore": [
+    {
+      "air": false,
+      "city": false,
+      "fp": false,
+      "chars": 72475
+    },
+    {
+      "air": false,
+      "city": true,
+      "fp": true,
+      "height": 0,
+      "chars": 74287
+    },
+    {
+      "air": true,
+      "city": false,
+      "fp": false,
+      "height": 1.650000000000022,
+      "chars": 61235
+    }
+  ]
+}

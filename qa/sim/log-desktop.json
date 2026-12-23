@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "mode": "desktop",
+  "errors": [],
+  "http": [],
+  "failed": [],
+  "warnings": [],
+  "photoStats": [
+    {
+      "bytes": 50337,
+      "width": 1024,
+      "height": 640,
+      "contrast": 39.020488211906134
+    },
+    {
+      "bytes": 54354,
+      "width": 1024,
+      "height": 640,
+      "contrast": 52.71524315819458
+    }
+  ],
+  "restored": true,
+  "storage": {
+    "photos": 48,
+    "unsaved": 0,
+    "entries": 48,
+    "chars": 2858000
+  }
+}

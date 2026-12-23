@@ -1,0 +1,183 @@
+{
+  "mode": "timing",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "errors": [],
+  "warnings": [],
+  "http": [],
+  "failed": [],
+  "shots": [],
+  "passed": true,
+  "glb": 200,
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1060 3GB (0x00001C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "segments": {
+    "landing": {
+      "samples": 1364,
+      "duration": 7589.100000000002,
+      "fps": 179.7314569580055,
+      "p95": 5.700000000000728,
+      "max": 11.100000000000364,
+      "over33": 0,
+      "maxPeople": 68,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "view": {
+      "samples": 421,
+      "duration": 2361.2000000000007,
+      "fps": 178.2991699136032,
+      "p95": 5.600000000002183,
+      "max": 16.700000000000728,
+      "over33": 0,
+      "maxPeople": 42,
+      "maxSpeed": 6.6498793218103875,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "seat": {
+      "samples": 262,
+      "duration": 1455.6000000000022,
+      "fps": 179.9945039846109,
+      "p95": 5.69999999999709,
+      "max": 5.700000000000728,
+      "over33": 0,
+      "maxPeople": 41,
+      "maxSpeed": 0.057590290534824826,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "driving": {
+      "samples": 423,
+      "duration": 2350,
+      "fps": 180,
+      "p95": 5.600000000002183,
+      "max": 5.700000000000728,
+      "over33": 0,
+      "maxPeople": 46,
+      "maxSpeed": 32.99999999999999,
+      "height": 0,
+      "slip": 1.6659660089922526e-16,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "turbo": {
+      "samples": 290,
+      "duration": 1622.2000000000007,
+      "fps": 178.76957218592025,
+      "p95": 5.700000000000728,
+      "max": 16.700000000000728,
+      "over33": 0,
+      "maxPeople": 34,
+      "maxSpeed": 55.48588132997102,
+      "height": 0,
+      "slip": 0.3323440281450704,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "walk": {
+      "samples": 429,
+      "duration": 2388.899999999998,
+      "fps": 179.58056009041834,
+      "p95": 5.600000000002183,
+      "max": 11.100000000002183,
+      "over33": 0,
+      "maxPeople": 42,
+      "maxSpeed": 6.649999999999995,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "run": {
+      "samples": 378,
+      "duration": 2100.100000000002,
+      "fps": 179.99142897957222,
+      "p95": 5.600000000002183,
+      "max": 5.700000000000728,
+      "over33": 0,
+      "maxPeople": 42,
+      "maxSpeed": 12.599999999999886,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "lift": {
+      "samples": 539,
+      "duration": 3011.2000000000007,
+      "fps": 178.99840595111579,
+      "p95": 5.69999999999709,
+      "max": 16.599999999998545,
+      "over33": 0,
+      "maxPeople": 32,
+      "maxSpeed": 11.658048664488222,
+      "height": 27.666559454093065,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "boost": {
+      "samples": 455,
+      "duration": 2527.7999999999956,
+      "fps": 179.99841759632915,
+      "p95": 5.600000000005821,
+      "max": 5.900000000001455,
+      "over33": 0,
+      "maxPeople": 35,
+      "maxSpeed": 47.39993853571138,
+      "height": 27.736260282636596,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "landingWave": {
+      "samples": 585,
+      "duration": 3255.5999999999985,
+      "fps": 179.69037965352015,
+      "p95": 5.600000000005821,
+      "max": 11.099999999998545,
+      "over33": 0,
+      "maxPeople": 6,
+      "maxSpeed": 42.28282317142091,
+      "height": 27.725539136931168,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "takeoff": {
+      "samples": 1367,
+      "duration": 7594.5,
+      "fps": 179.99868325762063,
+      "p95": 5.799999999995634,
+      "max": 5.900000000001455,
+      "over33": 0,
+      "maxPeople": 25,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    }
+  },
+  "gl": 0
+}

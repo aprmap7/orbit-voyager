@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "errors": [],
+  "http": [],
+  "failed": [],
+  "night": {
+    "dark": 0.8634611483059444,
+    "warmLightPixels": 3291,
+    "total": 113367
+  },
+  "photo": "STARDRIFT-earth-1P.jpg",
+  "fromJournal": "triton",
+  "gl": 0
+}

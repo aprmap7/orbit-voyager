@@ -1,0 +1,75 @@
+{
+  "mode": "gallery",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "passed": true,
+  "errors": [],
+  "http": [],
+  "badRequests": [],
+  "warnings": [],
+  "measures": [],
+  "meta": {
+    "maps": {
+      "clouds": [
+        2048,
+        1024
+      ],
+      "night": [
+        2048,
+        1024
+      ],
+      "earth": [
+        4096,
+        2048
+      ],
+      "sun": [
+        2048,
+        1024
+      ],
+      "saturn": [
+        2048,
+        1024
+      ],
+      "moon": [
+        2048,
+        1024
+      ],
+      "mars": [
+        2048,
+        1024
+      ],
+      "mercury": [
+        2048,
+        1024
+      ],
+      "rings": [
+        4096,
+        10
+      ],
+      "jupiter": [
+        2048,
+        1024
+      ],
+      "uranus": [
+        2048,
+        1024
+      ],
+      "venus": [
+        2048,
+        1024
+      ],
+      "neptune": [
+        2048,
+        1024
+      ]
+    },
+    "logDepth": true,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1060 3GB (0x00001C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "resolution": [
+      1440,
+      900
+    ]
+  }
+}

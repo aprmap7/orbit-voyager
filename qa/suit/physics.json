@@ -1,0 +1,53 @@
+{
+  "reference": {
+    "moon": {
+      "positionErrorKm": 6.81058005221863e-9,
+      "velocityErrorKmS": 3.0339078732238915e-15
+    },
+    "earth": {
+      "positionErrorKm": 1.5287596943305882e-7,
+      "velocityErrorKmS": 3.4547743046400664e-14
+    },
+    "phobos": {
+      "positionErrorKm": 1.344188967543436e-8,
+      "velocityErrorKmS": 2.1897020778056687e-15
+    },
+    "titan": {
+      "positionErrorKm": 1.0941778496978609e-7,
+      "velocityErrorKmS": 4.950150691486844e-15
+    },
+    "saturn": {
+      "positionErrorKm": 9.830532192027894e-7,
+      "velocityErrorKmS": 5.692299949810124e-15
+    },
+    "triton": {
+      "positionErrorKm": 8.985477254160516e-8,
+      "velocityErrorKmS": 3.922089704712238e-15
+    }
+  },
+  "passed": true,
+  "steering": [
+    0.34730706728623045,
+    0.34730706728623045
+  ],
+  "surfaceG": 9.820224436580055,
+  "inertia": {
+    "before": 4532.951881078544,
+    "after": 4532.951881081143,
+    "courseAngle": 0,
+    "noseAngle": 1.4332565791190888
+  },
+  "orbit": {
+    "start": 22999.340323996144,
+    "period": 34712.35297621971,
+    "min": 22999.313911099318,
+    "max": 22999.68556470983,
+    "closureAngle": 0.000051602275861417644
+  },
+  "flyby": {
+    "minAltitudeKm": 7931.946877438214,
+    "peakSpeed": 13.843204313909315,
+    "outboundSpeed": 11.999974888828888,
+    "turnDegrees": 19.31552847451794
+  }
+}

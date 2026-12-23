@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "mode": "offline",
+  "errors": [],
+  "http": [],
+  "failed": [],
+  "warnings": [],
+  "photoStats": [
+    {
+      "bytes": 50348,
+      "width": 1024,
+      "height": 640,
+      "contrast": 39.01788012513202
+    },
+    {
+      "bytes": 54359,
+      "width": 1024,
+      "height": 640,
+      "contrast": 52.665828014059926
+    }
+  ],
+  "restored": true
+}
