@@ -143,6 +143,13 @@ Desktop.ini
 !/qa/suit/timing.json
 !/qa/suit/wide-car.png
 !/qa/suit/wide.json
+!/qa/mir/navigation.json
+!/qa/mir/pc.json
+!/qa/mir/phone.json
+!/qa/mir/windows/baseline1.json
+!/qa/mir/windows/baseline2.json
+!/qa/mir/windows/inspection.json
+!/qa/mir/windows/timing.json
 !/qa/voyager/air-nav.json
 !/qa/voyager/atlas.json
 !/qa/voyager/camera-path.json

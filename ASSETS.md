@@ -33,8 +33,21 @@
 ## 미르시티 탐사원
 
 - [Three.js r180 공식 예제 Soldier.glb](https://github.com/mrdoob/three.js/blob/r180/examples/models/gltf/Soldier.glb)를 `dist/assets/Soldier.glb`에 원본 그대로 보관합니다. 크기는 2,160,468바이트이며 SHA-256은 `DFB230FC1F942F259DD00281A1186953AD602FC5D69067CE63E24B2AA439736B`입니다.
-- Three.js r180의 GLTFLoader로 읽고 원본의 Idle, Walk, Run, TPose를 AnimationMixer로 혼합합니다. 비행 자세, 추진기, 발광 바이저와 바닥 그림자는 게임 실행 중 적용합니다. 도로의 호버카와 시민, 빗물 효과는 프로젝트에서 생성합니다.
+- Three.js r180의 GLTFLoader로 읽고 원본의 Idle, Walk, Run, TPose를 AnimationMixer로 혼합합니다. 비행 자세, 추진기, 발광 바이저와 바닥 그림자는 게임 실행 중 적용합니다. 도로의 호버카와 빗물 효과는 프로젝트에서 생성합니다.
 - 오프라인 파일에는 같은 바이너리가 포함됩니다. 모델을 불러올 때 외부 서비스나 계정이 필요하지 않습니다.
+
+## 미르시티 시민
+
+- `dist/assets/Citizens.glb`는 [Three.js r180 공식 예제](https://github.com/mrdoob/three.js/tree/r180/examples/models/gltf)의 두 모델을 바탕으로 만들었습니다. 크기는 901,168바이트이며 SHA-256은 `788CC392225ADDE75295B78102EF4ACE7F3D56D20A08893897D9BEF52D590AA4`입니다.
+
+| 원본 | 크기 | SHA-256 |
+| --- | ---: | --- |
+| [Xbot.glb](https://github.com/mrdoob/three.js/blob/r180/examples/models/gltf/Xbot.glb) | 2,930,032바이트 | `002F8D269DE68E5DCE3D25195CAF390D1AA359BBFAAE3FCF4C8DC78EC36C3BA5` |
+| [Michelle.glb](https://github.com/mrdoob/three.js/blob/r180/examples/models/gltf/Michelle.glb) | 3,276,888바이트 | `7A87E15A99CCBC5E5877BE66E1E4ECAE0A581ADCAFA0CCE1A5569F49909E968E` |
+
+- 뼈대를 22개 관절로 줄이고 옷차림 네 가지(코트, 패딩, 안드로이드, 미셸)를 각각 세 단계 정밀도로 만들었습니다. 삼각형 수는 가까운 거리 4,700~5,848개, 중간 거리 1,399~2,306개, 먼 거리 362~634개입니다. 코트와 패딩, 모자, 가방 같은 의상은 프로젝트에서 모델링했습니다. 대기, 걷기, 달리기, 끄덕임, 고개 젓기, 우산 들고 서기와 걷기, 휴대폰 보기의 여덟 동작이 들어 있습니다. 만드는 과정은 `tools/citizens.mjs`에 있으며 게임 실행에는 필요하지 않습니다.
+- 두 원본의 관절 이름은 Adobe Mixamo 형식입니다. [Adobe 안내](https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html)는 Mixamo 캐릭터와 애니메이션을 게임을 비롯한 개인·상업 프로젝트에 로열티 없이 쓸 수 있다고 설명합니다. 게임의 일부로 사용하고, 모델 파일만 따로 재배포하거나 판매하지 마세요.
+- 시민 파일을 읽지 못하면 `Soldier.glb`가 시민 역할을 대신합니다. 오프라인 HTML에도 같은 파일이 포함됩니다.
 
 ## 모형과 효과
 

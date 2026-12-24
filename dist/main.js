@@ -5,7 +5,8 @@ import {Soundscape} from './audio.js';
 import {route} from './route.js';
 import {Navigator,stops} from './navigation.js';
 import {Journal} from './journal.js';
-import {drawInstruments,drawBeacon,fillNavigation,fillInfo} from './instruments.js';
+import {drawInstruments,drawBeacon,drawWaypoint,fillNavigation,fillInfo} from './instruments.js';
+import {spots} from './tour.js';
 
 const $=id=>document.getElementById(id);
 const text=(id,value)=>{const el=$(id);if(el.textContent!==value)el.textContent=value;};
@@ -25,6 +26,10 @@ let contextLost=false,suspended=document.hidden;
 const nav=new Navigator((type,b)=>{
   if(type==='land'||type==='depart'){message=0;sound.reentry(type==='depart');}
   if(type==='landed'||type==='liftoff'){clearInputs();sound.ui();if(type==='liftoff')setView(fp);}
+  if(type==='landed')for(const s of spots)if(journal.hasSpot(s.id))nav.city.tour.seen.add(s.id);
+  if(type==='blocked')note('머리 위가 트인 곳에서 이륙하세요.');
+  if(type==='spot'&&!journal.hasSpot(b.id)){sound.ui();note('포토 스팟 · '+b.name);}
+  if(type==='course')courseEvent(b);
   if(type==='warp')sound.warp(false);
   if(type==='arrive'||type==='crossed'){sound.arrival();note(b.name+(type==='crossed'?' 고리 통과':' 도착'));}
   if(type==='cancel')note('수동 비행');
@@ -37,11 +42,12 @@ const nav=new Navigator((type,b)=>{
   if(type==='clear')note('안전 고도 복귀');
   if(type==='space')note(b.name+' 대기권 이탈');
 });
-nav.orbits=read('orbits',false);
+nav.orbits=read('orbits',false);nav.records=read('course',{});
 export {sound,display,nav};
 const canvas=$('space');
 export const journal=new Journal(nav,canvas);
 let surfacesReady=false,reopenPhoto=false;
+const probe=nav.position.clone();
 const hud=$('hud');
 const steer={x:0,y:0,boost:false,brake:false};
 const touch={x:0,y:0,stick:null,boostBtn:null,brakeBtn:null,turboBtn:null};
@@ -197,6 +203,29 @@ function changeSector(by){
   if(screen!=='menu'||!ready)return;
   preview=sector=(sector+by+route.length)%route.length;refreshPreview();
 }
+function courseEvent(e){
+  const name=e.course.name;
+  if(e.state==='start'){sound.warp(false);note(name+' 출발','#ffc6e4');}
+  if(e.state==='gate')sound.ring(e.index,e.total);
+  if(e.state==='fail')note(name+' 종료 · 시작 링에서 다시 도전하세요.','#ffd0a6');
+  if(e.state==='finish'){
+    sound.finish(e.record);write('course',nav.records);nav.city?.tour.seen.add(e.course.id);
+    note(e.medal+' '+e.time.toFixed(2)+'초'+(e.record?' · 신기록':''),'#ffe0a0');message=3.4;
+  }
+}
+// One press per target: the nearest unseen place, each place in turn, then off.
+function guide(){
+  const w=nav.city;if(screen!=='play'||w?.stage!=='street')return;
+  const name=w.tour.next();sound.ui();note(name?'길안내 · '+name:'길안내 끄기');w.tour.step(w,w.x,w.h,w.z,0,()=>{});drawInstruments(nav);
+}
+function landmarkPhoto(spot,quiet){
+  const w=nav.city,result=journal.shootSpot(spot,!w.third);
+  if(result.error)return;
+  w.tour.seen.add(spot.id);$('journalBtn').classList.add('newEntry');
+  if(quiet)return;
+  sound.shutter();const el=$('flash');el.classList.remove('on');void el.offsetWidth;el.classList.add('on');
+  note((result.persisted?'명소 기록 ':'이 탭에만 보관 ')+journal.spotCount+' / '+spots.length+' · '+spot.name);message=2.4;drawInstruments(nav);
+}
 function note(msg,color='#a2f4ff'){
   message=1.23;text('event',msg);$('event').style.color=color;
 }
@@ -221,7 +250,7 @@ function launch(){
   previous=performance.now();
 }
 function home(){
-  document.body.classList.remove('city','walking','driving');
+  document.body.classList.remove('city','walking','driving','race');
   text('boostLabel','부스터');text('brakeLabel','감속');
   $('boostBtn').ariaLabel='부스터 워프';$('brakeBtn').ariaLabel='감속 브레이크';
   closeDialog();showScreen('menu');fp=false;message=0;
@@ -295,9 +324,9 @@ function atmosphere(){
 }
 function carAction(){
   const w=nav.city;
-  if(screen!=='play'||w?.stage!=='street'||w.transfer)return;
+  if(screen!=='play'||w?.stage!=='street'||w.transfer||w.ride)return;
   if(!interact(w)){
-    note(w.h>1?'지면에 내려서 탑승하세요.':'가까운 차량까지 '+Math.ceil(w.distance)+' m　·　4 m 안에서 탑승');
+    note(!w.grounded?'지면에 내려서 탑승하세요.':'가까운 차량까지 '+Math.ceil(w.distance)+' m　·　4 m 안에서 탑승');
     return;
   }
   clearInputs();sound.ui();drawInstruments(nav);canvas.focus({preventScroll:true});
@@ -307,6 +336,7 @@ function landing(){
   if(nav.city?.driving){note('차량에서 내린 뒤 이륙하세요.');return;}
   if(!nav.land()){
     if(!nav.city)note('지구 고도 2 km 이하에서 착륙할 수 있습니다.');
+    else if(nav.city.ride)note('승강기가 멈춘 뒤 이륙하세요.');
     return;
   }
   clearInputs();canvas.focus({preventScroll:true});drawInstruments(nav);
@@ -391,7 +421,7 @@ function bind(){
   $('orbitBtn').onclick=orbit;
   $('ringBtn').onclick=()=>{nav.warp(nav.near.id,true);drawInstruments(nav);};
   $('airBtn').onclick=atmosphere;
-  $('landBtn').onclick=landing;$('seatBtn').onclick=carAction;
+  $('landBtn').onclick=landing;$('seatBtn').onclick=carAction;$('guide').onclick=guide;
   $('flightActions').insertBefore($('streetPhoto'),$('landBtn'));
   $('streetPhoto').onclick=()=>capture();
   $('scrim').onclick=e=>{if(e.target===$('scrim'))back();};
@@ -459,6 +489,7 @@ function bind(){
       if(nav.city.stage!=='street')return;
       if(code==='KeyF'){e.preventDefault();carAction();return;}
       if(code==='KeyV'){e.preventDefault();cameraView();return;}
+      if(code==='KeyG'){e.preventDefault();guide();return;}
       if(!['KeyK','KeyH','KeyB','ShiftLeft','ShiftRight'].includes(code))return;
     }
     if(code==='KeyG'){go();return;}
@@ -575,7 +606,9 @@ function frame(now){
     brake:menu?0:nav.brake,progress:menu?0:nav.progress,sector,paused,menu,air:!menu&&(!nav.city||nav.city.airMix>0)?nav.air:null,city:menu?null:nav.city});
   const aimPoint=display.render(pilot,elapsed,menu,sector,fp,!prefs.vibration,pan);
   if(screen==='play'){
+    const w=nav.city,manual=journal.pending,framed=w?.stage==='street'&&surfacesReady&&!w.tour.run&&!w.transfer?w.tour.framed(display.metro.camera,probe):null;
     const result=journal.frame(fp,surfacesReady);
+    if(framed&&(manual||!journal.hasSpot(framed.id)))landmarkPhoto(framed,manual);
     if(result){
       if(result.fresh)$('journalBtn').classList.add('newEntry');
       if(result.error)note('사진을 저장하지 못했습니다.');
@@ -584,7 +617,7 @@ function frame(now){
       reopenPhoto=false;
     }
   }
-  if(!menu)drawBeacon(nav,aimPoint);
+  if(!menu){drawBeacon(nav,aimPoint);drawWaypoint(nav,aimPoint);}
   if(!ready){ready=true;text('startLabel','비행 시작');$('start').disabled=false;}
   dirty=false;
   requestAnimationFrame(frame);

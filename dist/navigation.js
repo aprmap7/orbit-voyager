@@ -214,7 +214,8 @@ export class Navigator {
   land(){
     if(this.city){
       if(this.city.stage!=='street'||this.city.driving)return false;
-      this.city.depart();this.report('depart',this.near);return true;
+      if(!this.city.depart()){this.report('blocked',this.near);return false;}
+      this.report('depart',this.near);return true;
     }
     if(!canLand(this))return false;
     this.city=new Walk(this);this.report('land',this.near);return true;

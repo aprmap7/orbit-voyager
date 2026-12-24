@@ -1,0 +1,72 @@
+{
+  "mode": "phone",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "passed": true,
+  "errors": [],
+  "failed": [],
+  "http": [],
+  "spots": {
+    "whale": 40998,
+    "tower": 34948,
+    "port": 40770,
+    "tunnel": 40658,
+    "garden": 34076,
+    "harbor": 41997
+  },
+  "courses": {
+    "drive": {
+      "time": 18.777900000000287,
+      "missed": 0,
+      "medal": "골드"
+    },
+    "flight": {
+      "time": 11.361299999999803,
+      "missed": 0,
+      "medal": "골드"
+    }
+  },
+  "fps": {
+    "street": {
+      "frames": 435,
+      "fps": 166.9,
+      "p95": 11.1,
+      "max": 17.1
+    },
+    "drive": {
+      "frames": 3558,
+      "fps": 179.9,
+      "p95": 5.7,
+      "max": 11.2
+    },
+    "flight": {
+      "frames": 2135,
+      "fps": 179.2,
+      "p95": 5.7,
+      "max": 11.4
+    }
+  },
+  "people": {
+    "total": 411,
+    "visible": 21,
+    "umbrellas": 8,
+    "pose": "idle",
+    "player": false,
+    "near": 0,
+    "mid": 4,
+    "far": 17,
+    "updates": 54,
+    "watching": 0,
+    "dodging": 0,
+    "source": "Citizens.glb",
+    "budget": 80
+  },
+  "gap": 2.7171415783962676,
+  "gl": 0,
+  "restored": [
+    6,
+    2
+  ]
+}

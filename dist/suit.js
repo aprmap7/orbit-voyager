@@ -71,9 +71,10 @@ function projectedShadow(renderer,scene,skin){
  }));
  plane.name='Pilot · live skin projection';plane.rotation.x=-Math.PI*.5;scene.add(plane);
  return (w,cam,strength)=>{
-   plane.visible=strength>.02&&w.actorY<2.9;
+   const ground=w.base||0,above=w.actorY-ground;
+   plane.visible=strength>.02&&above<2.9;
    if(!plane.visible)return;
-   plane.position.set(w.x,.018,w.z);origin.value.set(w.x,0,w.z);power.value=strength*(1-T.MathUtils.smoothstep(w.actorY,0,2.9));
+   plane.position.set(w.x,ground+.03,w.z);origin.value.set(w.x,ground,w.z);power.value=strength*(1-T.MathUtils.smoothstep(above,0,2.9));
    copy.matrix.copy(skin.matrixWorld);
    const back=renderer.getRenderTarget();renderer.setRenderTarget(target);renderer.render(silhouettes,cam);renderer.setRenderTarget(back);
  };
@@ -177,7 +178,7 @@ export async function createPilot(scene,renderer){
      }
    }
    for(const s of skins)s.skeleton.update();
-   shadow(w,cam,visible);state.shadow=visible>.02&&w.actorY<2.9;
+   shadow(w,cam,visible);state.shadow=visible>.02&&w.actorY-(w.base||0)<2.9;
    fx.update(w,cam,dt,visible);wake(w,cam);
  }
  return {update,state,model,avatar,mixer,actions,fx};

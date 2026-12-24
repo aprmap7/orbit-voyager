@@ -1,0 +1,317 @@
+{
+  "mode": "timing",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (74,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed"
+  ],
+  "http": [],
+  "failed": [],
+  "shots": [],
+  "passed": true,
+  "glb": 200,
+  "brand": [
+    "ORBIT VOYAGER · 태양계 탐사 시뮬레이터",
+    "ORBIT VOYAGER",
+    300,
+    0
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1060 3GB (0x00001C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "continuity": {
+    "inverted": 0,
+    "entry": 1467,
+    "exit": 673,
+    "landing": 696,
+    "takeoff": 753,
+    "maxFov": 0.1548458009352771,
+    "maxAngle": 0.025600165021668772,
+    "maxRelativeStep": 0.09364986377022347,
+    "wind": 0.19592975080013275,
+    "shear": 0.11099441349506378,
+    "heat": 1
+  },
+  "probe": {
+    "fences": 322,
+    "completed": 322,
+    "depth": 1,
+    "errors": 0
+  },
+  "segments": {
+    "entry": {
+      "samples": 771,
+      "duration": 5744.5,
+      "fps": 134.21533640873878,
+      "wallFps": 134.1989834995474,
+      "rendered": 771,
+      "p95": 16.5,
+      "max": 60.79999999999927,
+      "over33": 1,
+      "maxPeople": 29,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "plasma": {
+      "samples": 527,
+      "duration": 5544.499999999998,
+      "fps": 95.04914780413024,
+      "wallFps": 95.04743353904097,
+      "rendered": 527,
+      "p95": 16.700000000000728,
+      "max": 22.30000000000291,
+      "over33": 0,
+      "maxPeople": 29,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "clouds": {
+      "samples": 170,
+      "duration": 1950.300000000003,
+      "fps": 87.16607701379262,
+      "wallFps": 87.18842958332088,
+      "rendered": 170,
+      "p95": 16.900000000001455,
+      "max": 27.799999999999272,
+      "over33": 0,
+      "maxPeople": 29,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "cruise": {
+      "samples": 250,
+      "duration": 2760.9000000000015,
+      "fps": 90.55018291136943,
+      "wallFps": 90.53706587437827,
+      "rendered": 250,
+      "p95": 16.799999999999272,
+      "max": 17.099999999998545,
+      "over33": 0,
+      "maxPeople": 29,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "landing": {
+      "samples": 695,
+      "duration": 7733.699999999997,
+      "fps": 89.86642874691289,
+      "wallFps": 89.81881154836378,
+      "rendered": 695,
+      "p95": 16.69999999999709,
+      "max": 116.40000000000146,
+      "over33": 2,
+      "maxPeople": 49,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "view": {
+      "samples": 192,
+      "duration": 2394.5999999999985,
+      "fps": 80.18040591330498,
+      "wallFps": 80.85912823752369,
+      "rendered": 192,
+      "p95": 16.80000000000291,
+      "max": 99.90000000000146,
+      "over33": 2,
+      "maxPeople": 41,
+      "maxSpeed": 6.6498793218103875,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "seat": {
+      "samples": 129,
+      "duration": 1439.300000000003,
+      "fps": 89.6269019662334,
+      "wallFps": 89.7204061772182,
+      "rendered": 129,
+      "p95": 16.60000000000582,
+      "max": 16.799999999995634,
+      "over33": 0,
+      "maxPeople": 37,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "driving": {
+      "samples": 207,
+      "duration": 2338.7999999999956,
+      "fps": 88.50692662904069,
+      "wallFps": 88.47666267760616,
+      "rendered": 207,
+      "p95": 16.599999999998545,
+      "max": 17.099999999998545,
+      "over33": 0,
+      "maxPeople": 36,
+      "maxSpeed": 32.99999999999999,
+      "height": 0,
+      "slip": 1.6552158068386666e-16,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "turbo": {
+      "samples": 146,
+      "duration": 1633.3999999999942,
+      "fps": 89.38410677115252,
+      "wallFps": 89.4882010419859,
+      "rendered": 146,
+      "p95": 11.599999999998545,
+      "max": 16.900000000001455,
+      "over33": 0,
+      "maxPeople": 22,
+      "maxSpeed": 55.48591928566943,
+      "height": 0,
+      "slip": 0.34413510101952516,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "walk": {
+      "samples": 186,
+      "duration": 2388.699999999997,
+      "fps": 77.86662201197313,
+      "wallFps": 77.89270907472496,
+      "rendered": 186,
+      "p95": 16.900000000001455,
+      "max": 17.700000000004366,
+      "over33": 0,
+      "maxPeople": 37,
+      "maxSpeed": 6.649999999999995,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "run": {
+      "samples": 184,
+      "duration": 2094.2999999999956,
+      "fps": 87.85751802511598,
+      "wallFps": 87.75695139907035,
+      "rendered": 184,
+      "p95": 16.400000000001455,
+      "max": 16.80000000000291,
+      "over33": 0,
+      "maxPeople": 30,
+      "maxSpeed": 12.599999999999886,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "lift": {
+      "samples": 287,
+      "duration": 3000.2000000000044,
+      "fps": 95.66028931404558,
+      "wallFps": 95.71771611602257,
+      "rendered": 287,
+      "p95": 11.30000000000291,
+      "max": 16.900000000001455,
+      "over33": 0,
+      "maxPeople": 21,
+      "maxSpeed": 10.778967847993078,
+      "height": 27.72671506894418,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "boost": {
+      "samples": 220,
+      "duration": 2533.300000000003,
+      "fps": 86.84324793747277,
+      "wallFps": 86.75078864353313,
+      "rendered": 220,
+      "p95": 16.700000000004366,
+      "max": 17.599999999998545,
+      "over33": 0,
+      "maxPeople": 22,
+      "maxSpeed": 47.399942450981364,
+      "height": 27.8014396594942,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "landingWave": {
+      "samples": 327,
+      "duration": 3244.4000000000015,
+      "fps": 100.78905190482057,
+      "wallFps": 100.66804174454329,
+      "rendered": 327,
+      "p95": 11.299999999995634,
+      "max": 16.599999999998545,
+      "over33": 0,
+      "maxPeople": 9,
+      "maxSpeed": 39.23546332910848,
+      "height": 27.751073634990966,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "takeoff": {
+      "samples": 754,
+      "duration": 7589.199999999997,
+      "fps": 99.35171032519901,
+      "wallFps": 99.40148179389452,
+      "rendered": 754,
+      "p95": 16.400000000001455,
+      "max": 22.200000000004366,
+      "over33": 0,
+      "maxPeople": 15,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    },
+    "exit": {
+      "samples": 675,
+      "duration": 7244.500000000007,
+      "fps": 93.17413210021385,
+      "wallFps": 93.14584569543521,
+      "rendered": 675,
+      "p95": 16.80000000000291,
+      "max": 139.09999999999854,
+      "over33": 2,
+      "maxPeople": 0,
+      "maxSpeed": 0,
+      "height": 0,
+      "slip": 0,
+      "resolutions": [
+        "1920x1080"
+      ]
+    }
+  },
+  "gl": 0
+}

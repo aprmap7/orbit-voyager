@@ -2,5 +2,5 @@
   "name": "orbit-voyager",
   "private": true,
   "type": "module",
-  "scripts": { "start": "node server.cjs", "test": "node qa/nav.mjs", "test:browser": "node qa/suit.cjs pc", "offline": "node standalone.cjs" }
+  "scripts": { "start": "node server.cjs", "test": "node qa/nav.mjs", "test:city": "node qa/mir-nav.mjs", "test:browser": "node qa/suit.cjs pc", "offline": "node standalone.cjs" }
 }

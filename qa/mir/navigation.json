@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "ramps": 36,
+  "laps": {
+    "drive30": 19,
+    "drive60": 18.8,
+    "drive120": 19.01,
+    "flight30": 11.4,
+    "flight60": 11.35,
+    "flight120": 11.42
+  },
+  "rails": 27,
+  "pads": 24,
+  "lift": 3,
+  "dome": 3,
+  "tunnel": 3,
+  "under": 27,
+  "boulevard": 27,
+  "edges": 45,
+  "exits": 36,
+  "takeoffs": 54,
+  "flow": 3,
+  "wander": 420,
+  "maxStep": 0.38,
+  "spots": 6,
+  "blocks": 130,
+  "containers": 33
+}

@@ -1,0 +1,64 @@
+{
+  "errors": [],
+  "warnings": [
+    "THREE.WebGLProgram: Program Info Log: (74,17-27): warning X3577: value cannot be NaN, isnan() may not be necessary.  /Gis may force isnan() to be performed"
+  ],
+  "assets": {
+    "Soldier.glb": [
+      200,
+      "model/gltf-binary"
+    ],
+    "Citizens.glb": [
+      200,
+      "model/gltf-binary"
+    ]
+  },
+  "checks": [],
+  "gl": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "images": [
+    "old",
+    "orbit",
+    "plaza",
+    "port",
+    "garden",
+    "market",
+    "harbor",
+    "tube",
+    "edge",
+    "limit",
+    "crowd",
+    "trail"
+  ],
+  "oldPhoto": true,
+  "orbit": [
+    true,
+    60
+  ],
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1060 3GB (0x00001C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "boundary": [
+    290.5,
+    true
+  ],
+  "responses": {
+    "watch": 11,
+    "dodge": 1
+  },
+  "programs": [
+    77,
+    0
+  ],
+  "passed": true
+}

@@ -247,3 +247,51 @@ body.walking #cameraBtn[aria-pressed=true]{border-color:#74e5ffb5;color:#98f8ff}
  .touch body.driving .driveTop{display:none}
 }
 
+
+/* Mir City upgrade: guide, photo spots and ring courses. */
+#instruments #guide{position:absolute;left:var(--pad);top:calc(var(--gap) + 82px);display:flex;align-items:center;gap:9px;padding:9px 13px 9px 11px;border-radius:22px;font-size:14px;font-weight:620;color:#dff6ff;max-width:min(330px,60vw)}
+#guideArrow{width:17px;height:17px;color:#7df3ff;transition:transform .09s linear}
+#guideName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#guideFar{font:600 12px var(--track);color:#8deaff;white-space:nowrap}
+#guide kbd{font-size:11px;padding:2px 6px}
+#streetHud #courseHud{left:50%;top:calc(var(--gap) + 56px);transform:translateX(-50%);min-width:210px;padding:11px 20px 12px;text-align:center;border-color:#ff9bd06e}
+#courseHud small{display:block;font-size:12px;color:#ffc4e2;font-weight:640}
+#courseHud>div{display:flex;align-items:baseline;justify-content:center;gap:12px;margin-top:3px}
+#courseTime{font:700 27px var(--track);letter-spacing:.02em;font-variant-numeric:tabular-nums}
+#courseRing{font:600 14px var(--track);color:#ffd59a}
+#courseBest{display:block;font-size:12px;color:#c4d6e8;margin-top:2px}
+#courseHud.fly{border-color:#8dffc27a}#courseHud.fly small{color:#b6ffd8}
+#courseHud.done{border-color:#ffd58fb0;box-shadow:0 0 34px #ffb3473d}
+body.race #event{top:38%}
+#streetHud #spotFrame{inset:17% 21%;filter:drop-shadow(0 0 7px #28dfff66)}
+#spotFrame i{position:absolute;width:34px;height:34px;border:2px solid #a8f4ff;opacity:.86}
+#spotFrame i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}
+#spotFrame i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0}
+#spotFrame i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}
+#spotFrame i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0}
+#spotName{position:absolute;left:50%;bottom:9px;transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:620;color:#e6fbff;background:#031422b0;border-radius:18px;padding:6px 13px}
+#waypoint{position:absolute;pointer-events:none;transform:translate(-50%,-50%);display:grid;place-items:center;font-size:12px;font-weight:650;color:#dcf8ff;text-shadow:0 1px 5px #000,0 0 3px #000}
+#waypoint i{width:12px;height:12px;transform:rotate(45deg);border:2px solid #7df3ff;box-shadow:0 0 12px #35dcff90}
+#waypoint span{position:absolute;top:18px;white-space:nowrap}
+#waypoint.gate i{width:20px;height:20px;border-color:#ffc065;border-radius:50%;box-shadow:0 0 16px #ffae4a}
+#flash{position:absolute;inset:0;background:#eafcff;opacity:0;pointer-events:none}
+#flash.on{animation:shutter .42s ease-out}
+@keyframes shutter{0%{opacity:.62}100%{opacity:0}}
+body.city:not(.walking) #waypoint{display:none!important}
+#photoView .spotRow{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+#photoView .spotRow span{font-size:12px;padding:5px 11px;border-radius:15px;border:1px dashed #a9c9e644;color:#9fb4c9}
+#photoView .spotRow span.on{border:1px solid #78e8ff77;color:#dff9ff;background:#123a4a8c}
+@media(max-width:980px){html:not(.touch) #streetHud #courseHud{top:var(--gap)}}
+.touch #instruments #guide{top:calc(var(--gap) + 97px);font-size:12px;padding:7px 11px 7px 9px;gap:6px;min-height:34px}
+.touch #guide kbd{display:none}.touch #guideFar{font-size:10px}.touch #guideArrow{width:14px;height:14px}
+.touch body.driving #instruments #guide{top:calc(var(--gap) + 63px)}
+.touch #courseTime{font-size:21px}.touch #courseRing{font-size:12px}
+.touch #streetHud #courseHud{top:calc(var(--gap) + 140px);padding:7px 15px 8px;min-width:168px}
+.touch #streetHud #spotFrame{inset:27% 12% 34%}
+@media(max-width:700px){.touch #walkHint{top:calc(var(--gap) + 140px)}}
+@media(max-height:490px){
+ .touch #streetHud #courseHud{top:var(--gap);display:flex;align-items:center;gap:12px;min-width:0;padding:5px 14px}
+ .touch #streetHud #courseHud[hidden]{display:none}
+ .touch #courseHud>div{margin:0}.touch #courseHud small,.touch #courseBest{display:none}
+ .touch #streetHud #spotFrame{inset:20% 30% 30%}
+}

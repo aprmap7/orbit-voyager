@@ -107,7 +107,7 @@ const vertexShader=`attribute vec3 ink;attribute float tag;varying vec3 N,P,shad
 const fragmentShader=`varying vec3 N,P,shade;varying float mode;uniform float power,braking;
  void main(){
    vec3 v=normalize(cameraPosition-P),n=normalize(N);if(dot(v,n)<0.)n=-n;
-   vec3 r=reflect(-v,n);float rim=pow(1.-max(0.,dot(n,v)),3.);
+   vec3 r=reflect(-v,n);float rim=pow(max(0.,1.-max(0.,dot(n,v))),3.);
    vec3 tube=mix(vec3(1.,.026,.19),vec3(.016,.55,.99),.5+.5*sin(r.x*4.+r.z*2.));
    float stripe=pow(max(0.,1.-abs(r.y-.12+.08*sin(r.x*11.))*4.9),3.);
    float sign=pow(max(0.,cos(16.*r.x+7.*r.z)),22.)*smoothstep(-.38,.5,r.y);
@@ -142,9 +142,11 @@ export function createRoadsters(scene){
    const cars=w.cars||parked;
    models.forEach(({shell,floor,power,braking},i)=>{
      const c=cars[i],t=w.clock;
-     shell.position.set(c.x,.166+.035*Math.sin(t*2.04+i)+.006*Math.cos(t*8),c.z);
-     shell.rotation.set(.012*c.power,c.yaw-.11*c.slip,.09*c.slip-.036*c.steer,'YXZ');
-     power.value=c.power;braking.value=c.stop;floor.position.set(c.x,.022,c.z);floor.rotation.y=c.yaw;
+     // Follow the deck: height, and nose up or down with its grade.
+     const y=c.y||0,tilt=Math.atan(c.slope||0);
+     shell.position.set(c.x,y+.166+.035*Math.sin(t*2.04+i)+.006*Math.cos(t*8),c.z);
+     shell.rotation.set(tilt+.012*c.power,c.yaw-.11*c.slip,.09*c.slip-.036*c.steer,'YXZ');
+     power.value=c.power;braking.value=c.stop;floor.position.set(c.x,y+.03,c.z);floor.rotation.y=c.yaw;floor.rotation.x=tilt-Math.PI/2;
    });
  }
  return {models,update};

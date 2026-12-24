@@ -47,6 +47,9 @@ export async function createRenderer(canvas,quality,nav) {
     target.texture.type=targetType;
     target.depthBuffer=false;
   }
+  // The blur chain would spread a single undefined texel over the whole frame.
+  const bright=bloom.materialHighPassFilter;
+  bright.fragmentShader=bright.fragmentShader.replace('float v = luminance','if(any(isnan(texel))||any(isinf(texel)))texel=vec4(0.);float v = luminance');
   composer.addPass(bloom);
   composer.addPass(new OutputPass());
   const fxaa=new ShaderPass(FXAAShader);
@@ -84,6 +87,9 @@ export async function createRenderer(canvas,quality,nav) {
   }
   const primer=new T.WebGLRenderTarget(32,24,{type:targetType});
   ship.group.position.z=-12;
+  // Scenes are only ever drawn offscreen. Compiling with that target set avoids
+  // a second, unused set of programs in the canvas colour space.
+  renderer.setRenderTarget(primer);
   await Promise.all([renderer.compileAsync(foreground,camera),renderer.compileAsync(metro.scene,metro.camera)]);
   renderer.setRenderTarget(primer);renderer.render(foreground,camera);
   space.prime();
@@ -174,7 +180,7 @@ export async function createRenderer(canvas,quality,nav) {
         if(walk.airMix<1)metro.render(walk,view,reduced);
         bloom.strength=.52-.22*walk.airMix;bloom.radius=.31-.09*walk.airMix;
         composer.render();
-        return {visible:false};
+        return walk.stage==='street'?metro.pointer(walk,view):{visible:false};
       }
       primary.camera=space.camera;bloom.radius=.22;
       const marker=space.render(view,t,menu,sector,pan,fov,cockpitMode);

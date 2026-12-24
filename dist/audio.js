@@ -483,6 +483,28 @@ export class Soundscape {
     this._rush(660, 3800, t, 0.91, 0.135, this.sfx, 0.092);
   }
 
+  // Course rings climb a pentatonic scale, the finish resolves it.
+  ring(index = 0, total = 12) {
+    if (!this.ctx || this.muted || this.paused) return;
+    const t = this.ctx.currentTime, scale = [0,2,4,7,9], step = Math.round(index / Math.max(1,total - 1) * 11);
+    const f = hz(67 + scale[step % 5] + 12 * Math.floor(step / 5));
+    this._tone(this.glass, f, f, t, .62, .1, this.sfx, 0, .004);
+    this._tone('sine', f * 2.01, f * 2, t + .012, .3, .034, this.sfx, 0, .003);
+    this._rush(900, 4200, t, .24, .05, this.sfx, .02);
+  }
+  finish(record = false) {
+    if (!this.ctx || this.muted || this.paused) return;
+    const t = this.ctx.currentTime;
+    (record ? [67,71,74,79,86] : [67,71,74,79]).forEach((m,i) => this._tone(this.glass, hz(m), hz(m), t + i * .085, 1.6, .1 - i * .01, this.sfx, (i - 2) * .2, .006));
+    this._rush(500, 5200, t, 1.1, .12, this.sfx, .1);
+  }
+  shutter() {
+    if (!this.ctx || this.muted || this.paused) return;
+    const t = this.ctx.currentTime;
+    this._rush(3900, 1500, t, .05, .2, this.sfx, .002, 1.4);
+    this._rush(2500, 900, t + .075, .07, .16, this.sfx, .002, 1.2);
+    this._tone('sine', 1244, 1244, t + .1, .42, .034, this.sfx, 0, .004);
+  }
   reentry(out=false) {
     if(!this.ctx||this.muted)return;
     const t=this.ctx.currentTime;

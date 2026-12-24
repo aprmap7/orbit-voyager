@@ -1,9 +1,10 @@
 import * as T from './vendor/three.module.min.js';
 import {eye} from './surface.js';
+import {roadsNear,solidAt,boxedAt} from './skyway.js';
 const {lerp,clamp,smoothstep}=T.MathUtils;
 const ease=(a,b,t)=>smoothstep(t,a,b);
 const start=new T.Vector3(),offset=new T.Vector3(),axis=new T.Vector3(),end=new T.Vector3();
-const sweep=new T.Ray(),bounds=new T.Box3(),hit=new T.Vector3();
+const sweep=new T.Ray(),bounds=new T.Box3(),hit=new T.Vector3(),ways=[];
 // Sweep the camera arm from the pilot's shoulders. Near a wall shorten the
 // arm quickly and let it extend gradually once the line of sight clears.
 function room(w,focus,delta,dt){
@@ -19,7 +20,15 @@ function room(w,focus,delta,dt){
    if(bounds.containsPoint(focus))continue;
    if(sweep.intersectBox(bounds,hit))reach=Math.min(reach,Math.max(.04,focus.distanceTo(hit)-.08));
  }
- if(delta.y<0)reach=Math.min(reach,length*(focus.y-.26)/-delta.y);
+ // Decks and tunnels are not boxes: march along the arm and stop short.
+ if(roadsNear(focus.x,focus.z,ways).length){
+   const boxed=boxedAt(focus.x,focus.y,focus.z);
+   for(let k=1,n=9;k<=n;k++){
+     const u=length*k/n;if(u>reach)break;
+     if(solidAt(focus.x+axis.x*u,focus.y+axis.y*u,focus.z+axis.z*u,boxed)){reach=Math.min(reach,Math.max(.04,length*(k-1)/n));break;}
+   }
+ }
+ if(delta.y<0)reach=Math.min(reach,length*Math.max(.05,focus.y-(w.base||0)-.26)/-delta.y);
  w.room=Math.min(reach,(w.room??length)+dt*11);
  return clamp(w.room/length,0,1);
 }

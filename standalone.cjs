@@ -29,6 +29,7 @@ for(const file of fs.readdirSync(path.join(dir,'assets/maps'))){
   if(/\.(?:jpg|png|webp)$/i.test(file))maps[file]=asset('maps/'+file,'image/'+(file.endsWith('.jpg')?'jpeg':file.split('.').pop()));
 }
 const suit=fs.readFileSync(path.join(dir,'assets/Soldier.glb')).toString('base64');
+const folk=fs.readFileSync(path.join(dir,'assets/Citizens.glb')).toString('base64');
 const html=read('index.html')
   .replace(/<link rel="preload"[^>]+>/,'')
   .replace('./assets/mark.svg',asset('mark.svg','image/svg+xml'))
@@ -39,6 +40,7 @@ const html=read('index.html')
   .replace('<link rel="stylesheet" href="./sim.css">','<style>'+read('sim.css')+'</style>')
   .replace('<link rel="stylesheet" href="./journal.css">','<style>'+read('journal.css')+'</style>')
   .replace('</head>',()=>'<script type="application/octet-stream" id="flightSuit">'+suit+'</script></head>')
+  .replace('</head>',()=>'<script type="application/octet-stream" id="cityFolk">'+folk+'</script></head>')
   .replace('</head>',()=>'<script id="maps" type="application/json">'+JSON.stringify(maps)+'</script></head>')
   .replace('</head>',()=>'<script type="importmap">'+JSON.stringify({imports})+'</script></head>')
   .replace('<script type="module" src="./main.js"></script>',()=>'<script type="module">import "'+entry+'";</script>\n<script type="text/plain" id="third-party-licenses">'+licenses+'</script>');

@@ -87,10 +87,14 @@
      <button id="goBtn"><svg><use href="#target"/></svg><span id="goText">목표 선택</span><kbd>G</kbd></button>
    </div>
    <div id="beacon" hidden><i></i><span></span></div>
+   <div id="waypoint" hidden><i></i><span></span></div>
    <section id="streetHud" hidden>
     <div class="glass" id="borough"><small>지구　/　MIR CITY</small><b id="district"></b></div>
     <div id="bearing" class="glass"><i></i><span id="heading"></span><i></i></div>
     <div id="boots" class="glass"><span id="streetView"></span><span id="walkState"></span><span id="walkValues"></span></div>
+    <button id="guide" class="glass" type="button" aria-label="길안내 목표 바꾸기" hidden><svg id="guideArrow" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2.5 19 21l-7-4.2L5 21z"/></svg><span id="guideName"></span><b id="guideFar"></b><kbd>G</kbd></button>
+    <div id="courseHud" class="glass" hidden><small id="courseName"></small><div><strong id="courseTime">0.0</strong><span id="courseRing"></span></div><span id="courseBest"></span></div>
+    <div id="spotFrame" hidden><i></i><i></i><i></i><i></i><span id="spotName"></span></div>
     <div id="walkHint"></div>
     <div id="driveHud" class="glass" hidden>
       <div class="driveTop"><b id="carName"></b><span id="gear"></span></div>
@@ -101,6 +105,7 @@
    </section>
    <button id="streetPhoto" class="glass" aria-label="도시 사진 촬영" hidden><svg><use href="#cam"/></svg></button>
  </div>
+ <div id="flash" aria-hidden="true"></div>
  <div id="pilot"></div>
  <div id="event" aria-live="polite"></div>
 </section>
@@ -138,6 +143,9 @@
     <div class="row"><span>도시 이동 · 시점</span><span>왼쪽 스틱 · 오른쪽 드래그</span></div>
     <div class="row"><span>비행슈트</span><span>점프 두 번 또는 길게 · 터보</span></div>
     <div class="row"><span>호버카</span><span>차 옆에서 탑승 · 스틱 조향</span></div>
+    <div class="row"><span>도시 길안내</span><span>왼쪽 위 화살표를 눌러 목표 변경</span></div>
+    <div class="row"><span>링 코스</span><span>색깔 링을 통과하면 바로 출발</span></div>
+    <div class="row"><span>전망대 승강기</span><span>타워 앞 초록 발판에서 버튼</span></div>
     <div class="row"><span>대기권</span><span>대기 진입 · 우주 복귀 버튼</span></div>
     <div class="row"><span>방향 조종</span><span>화면 왼쪽을 누른 채 원하는 방향으로 드래그</span></div>
     <div class="row"><span>워프 가속</span><span>주황색 부스터 길게 누르기</span></div>
@@ -159,9 +167,12 @@
    <div class="row"><span>상승 · 하강</span><span>Space · C / Ctrl / B</span></div>
    <div class="row"><span>호버카 탑승 · 하차</span><kbd>F</kbd></div>
    <div class="row"><span>운전 · 브레이크</span><span>WASD · B</span></div>
+   <div class="row"><span>도시 길안내 목표 바꾸기</span><kbd>G</kbd></div>
+   <div class="row"><span>미르 타워 전망대 승강기</span><kbd>F</kbd></div>
    <div class="row"><span>달리기 · 비행 부스트 · 터보 드리프트</span><kbd>Shift</kbd></div>
    <div class="row"><span>대기권 진입 · 우주 복귀</span><kbd>E</kbd></div>
    <p class="notes">미르시티에서는 Shift를 누른 채로 달릴 수 있습니다. Space로 상승하다 손을 떼면 공중에 머무릅니다. 도로 위 네온 차량에 4 m 이내로 접근하면 탑승할 수 있습니다. 도시 사진은 지구 일지에 한 장을 따로 보관합니다.</p>
+   <p class="notes">중앙 교차로 양쪽 램프로 스카이루프 고가도로에 올라가면 네온 터널과 외곽 네 구역으로 이어집니다. 명소 여섯 곳은 화면에 담으면 자동으로 일지에 기록됩니다. 분홍색 링은 호버카로, 초록색 링은 비행슈트로 통과하면 코스가 시작됩니다. 빠뜨린 링은 2초씩 더합니다.</p>
    <div class="row"><span>부스터 워프</span><span><kbd>Shift</kbd> / <kbd>Space</kbd> 누르기</span></div>
    <div class="row"><span>감속 브레이크</span><kbd>B</kbd></div>
    <div class="row"><span>시점 전환</span><kbd>C</kbd></div>
@@ -171,7 +182,7 @@
    <p class="notes">2026년 12월 20일 0시(TDB)의 궤도 요소에서 출발합니다. 추진을 멈추면 관성으로 날아가며 중력에 따라 경로가 휩니다. 천체 정보에서 공전에 진입하거나 시간 배율을 바꿀 수 있습니다. 감속을 길게 누르면 상대 위치를 유지합니다.</p>
    <p class="notes">금성·지구·화성과 외행성 네 곳에서 대기 진입을 선택하면 기체가 구름 아래로 하강합니다. 진입 후 위아래로 조종하면 고도를 바꾸고, 손을 떼면 고도를 유지합니다. 외행성의 고도는 1 bar 높이를 기준으로 합니다. 5 bar에서 자동 상승합니다.</p>
    <p class="notes">도착 시 자동 촬영합니다. 대기 안에서는 K 또는 일지의 촬영 버튼으로 찍습니다. 우주와 대기 사진은 시점별로 따로 보관합니다.</p>
-   <p class="notes credits">궤도 및 물리량 · <a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html" target="_blank" rel="noopener">NASA / JPL</a><br>Planet maps © <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope (INOVE)</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 일부 크기 및 형식 변경<br>탐사원 원본 · <a href="https://github.com/mrdoob/three.js/blob/r180/examples/models/gltf/Soldier.glb" target="_blank" rel="noopener">Three.js 예제 Soldier.glb</a> · 비행 장비 및 재질 변경</p>
+   <p class="notes credits">궤도 및 물리량 · <a href="https://ssd.jpl.nasa.gov/planets/approx_pos.html" target="_blank" rel="noopener">NASA / JPL</a><br>Planet maps © <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener">Solar System Scope (INOVE)</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 일부 크기 및 형식 변경<br>탐사원 원본 · <a href="https://github.com/mrdoob/three.js/blob/r180/examples/models/gltf/Soldier.glb" target="_blank" rel="noopener">Three.js 예제 Soldier.glb</a> · 비행 장비 및 재질 변경<br>미르시티 시민 원본 · Three.js 예제 <a href="https://github.com/mrdoob/three.js/blob/r180/examples/models/gltf/Xbot.glb" target="_blank" rel="noopener">Xbot.glb</a>, <a href="https://github.com/mrdoob/three.js/blob/r180/examples/models/gltf/Michelle.glb" target="_blank" rel="noopener">Michelle.glb</a> · 경량화, 의상 및 동작 변경</p>
   </section>
   <section id="options" hidden>
    <div class="row"><label for="quality">그래픽 품질</label><select id="quality"><option value="auto">자동 · 60 FPS 목표</option><option value="high">높음</option><option value="mid">균형</option><option value="low">성능 우선</option></select></div>
